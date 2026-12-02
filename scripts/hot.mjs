@@ -1,7 +1,7 @@
 // 山姆百貨 熱門搜尋關鍵字自動更新程式
 // ------------------------------------------------------------
 // 由 GitHub Actions 每天跑一次（見 .github/workflows/hot.yml），從
-// Google Analytics（山姆百貨 - GA4）讀取最近 14 天客人實際搜尋過的字，
+// Google Analytics（山姆百貨 - GA4）讀取最近 7 天客人實際搜尋過的字，
 // 挑出最熱門的前幾名寫進 hot.json，官網搜尋框下面的「熱門搜尋」會讀它。
 //
 // 搜尋字從哪來：客人每次搜尋都會開 /search?q=關鍵字 這個網址，GA4 有
@@ -20,7 +20,7 @@ import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 
 const PROPERTY = process.env.GA4_PROPERTY || '386380328';
-const DAYS = Number(process.env.HOT_DAYS || 14);           // 看最近幾天的搜尋資料
+const DAYS = Number(process.env.HOT_DAYS || 7);            // 看最近幾天的搜尋資料
 const TOP_N = Number(process.env.HOT_TOP_N || 8);
 const MIN_USERS = Number(process.env.HOT_MIN_USERS || 2);   // 至少幾個不同的人搜過才算
 const MIN_KEEP = Number(process.env.HOT_MIN_KEEP || 3);     // 上榜的字少於這個數就不覆蓋舊清單
