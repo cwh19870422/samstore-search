@@ -11,6 +11,7 @@
 //   2. 讀 hot.json 的熱門搜尋字，每個字挑 2 個名稱符合的商品
 //      （標籤：大家都在搜），每 4 格穿插 1 個。
 //   3. 逐一確認官網商品還在、有貨、沒有隱藏價格，缺貨的跳過。
+//   4. bestsellers-blocklist.txt 裡列的商品（名稱包含那段字）永遠不排進來。
 //
 // 安全與隱私：
 //   ・GA4 金鑰只從 GitHub Secret（環境變數 GA4_KEY）讀，不會印出來。
@@ -102,8 +103,8 @@ async function getProduct(handle) {
   return null;
 }
 
-function toCard(p, tag) {
-  if (!p || !p.handle || !p.title || p.hide_price) return null;
+function toCard(p, tag, blocked) {
+  if (!p || !p.handle || !p.title || p.hide_price || blocked(p.title)) return null;
   const vs = (p.variants || []).filter((v) => v.available);
   if (!p.available || !vs.length) return null;
   const prices = vs.map((v) => Number(v.price)).filter((n) => n > 0);
@@ -128,6 +129,13 @@ async function main() {
   const products = JSON.parse(await fs.readFile('products.json', 'utf8')).items || [];
   let keywords = [];
   try { keywords = JSON.parse(await fs.readFile('hot.json', 'utf8')).keywords || []; } catch { /* 沒有熱門搜尋就只排銷售 */ }
+
+  let blocklist = [];
+  try {
+    blocklist = (await fs.readFile('bestsellers-blocklist.txt', 'utf8')).split(/\r?\n/)
+      .map((x) => x.trim()).filter((x) => x && !x.startsWith('#')).map(norm);
+  } catch { /* 沒有排除名單就算了 */ }
+  const blocked = (title) => { const n = norm(title); return blocklist.some((b) => n.includes(b)); };
 
   // 商品名稱 → 網址代號（同名的取第一個）
   const byName = new Map();
@@ -173,7 +181,7 @@ async function main() {
       const h = getH(list[idxRef.i++]);
       if (used.has(h)) continue;
       used.add(h);
-      const c = toCard(await getProduct(h), tag);
+      const c = toCard(await getProduct(h), tag, blocked);
       await sleep(300);
       if (c) return c;
     }
