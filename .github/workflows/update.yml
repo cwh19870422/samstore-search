@@ -38,5 +38,6 @@ jobs:
             echo "沒有變動"
           else
             git commit -m "更新商品清單 $(date -u +%F)"
+            git pull --rebase origin main
             git push
           fi
