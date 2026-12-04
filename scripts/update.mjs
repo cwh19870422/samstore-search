@@ -84,6 +84,9 @@ function productInfo(j) {
   // （後台允許超賣、數量 0 仍顯示可購買的，也算缺貨）
   const qty = vs.reduce((sum, v) => sum + (Number.isFinite(Number(v.inventory_quantity)) ? Math.max(0, Number(v.inventory_quantity)) : (v.available ? 1 : 0)), 0);
   const a = j.available && avail.length && qty > 0 && !j.hide_price ? 1 : 0;
+  // 每個款式分開記：目前有貨（數量 1 以上）的款式 id
+  const inStock = vs.filter((v) => (Number.isFinite(Number(v.inventory_quantity)) ? Number(v.inventory_quantity) > 0 : v.available))
+    .map((v) => v.id).filter((id) => id != null).sort((x, y) => x - y);
   const p = pool.length ? Math.min(...pool) : 0;
   const q = pool.length ? Math.max(...pool) : 0;
   const fi = j.featured_image || (j.photo_urls && j.photo_urls[0]) || {};
@@ -95,7 +98,11 @@ function productInfo(j) {
     min: p,
     max: q,
   };
-  return { a, p, q, card };
+  // 價格變動用「所有款式」的價格比較，避免某個款式賣完、價格區間變了被誤判成變價
+  const all = vs.map((v) => Number(v.price)).filter((n) => n > 0);
+  const pa = all.length ? Math.min(...all) : 0;
+  const qa = all.length ? Math.max(...all) : 0;
+  return { a, p: pa, q: qa, v: a ? inStock : [], card };
 }
 
 function daysAgo(n) {
@@ -161,14 +168,15 @@ async function main() {
           let why = '';
           if (!old) { if (!prevMap.has(h)) why = 'new'; }   // 商品清單裡本來就沒有＝新上架
           else if (old.m) why = 'back';
-          else if (old.a === 0 && info.a === 1) why = 'restock';   // 數量 0 → 1 以上（有貨 → 0 不算）
+          else if (old.a === 0 && info.a === 1) why = 'restock';   // 整個商品數量 0 → 1 以上（有貨 → 0 不算）
+          else if (info.a === 1 && Array.isArray(old.v) && info.v.some((id) => !old.v.includes(id))) why = 'restock';   // 多規格：某個款式 0 → 1 以上
           else if (old.p !== info.p || old.q !== info.q) why = 'price';
           if (why) {
             events[h] = { d: today, why };
             if (why === 'new') evNew++; else if (why === 'back') evBack++; else if (why === 'restock') evRestock++; else evPrice++;
           }
           if (events[h]) events[h].card = info.card;
-          state[h] = { a: info.a, p: info.p, q: info.q };
+          state[h] = { a: info.a, p: info.p, q: info.q, v: info.v };
         }
       } catch { failed++; }
     } else if (res && res.status === 404) {
