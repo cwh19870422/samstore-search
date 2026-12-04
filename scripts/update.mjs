@@ -12,7 +12,8 @@
 //   5. 順便記下每個商品的庫存和價格（newarrivals-state.json），跟上一次比較，
 //      最近 7 天內「新上架、補貨（0 → 有貨）、隱藏後重新上架、價格變動」的
 //      商品，寫成 newarrivals.json 給官網「本週新品」頁使用；
-//      不到 24 個時，先用 30 天內的變化補，再用最近上架的商品（編號越大越新）補滿
+//      不到 24 個時，先用 30 天內的變化補，再用最近上架的商品（編號越大越新）補滿；
+//      最多 48 個（超過時，日期新的、新上架的優先）
 //
 // 慢速：Cyberbiz 每秒請求太多次會回 429 並暫時擋掉，所以每次請求之間
 // 至少間隔 SAM_DELAY_MS 毫秒，遇到 429 就等 60 秒再試。
@@ -34,6 +35,7 @@ const NEW_OUT = process.env.SAM_NEW_OUT || 'newarrivals.json';
 const NEW_DAYS = Number(process.env.SAM_NEW_DAYS || 7);   // 本週新品看最近幾天的變化
 const NEW_KEEP = Number(process.env.SAM_NEW_KEEP || 30);  // 不夠時，往前補到幾天內的變化
 const NEW_MIN = Number(process.env.SAM_NEW_MIN || 24);    // 本週新品至少顯示幾個，不夠就用最近上架的商品補滿
+const NEW_MAX = Number(process.env.SAM_NEW_MAX || 48);    // 本週新品最多顯示幾個
 const UA = 'samstore-search-updater (+https://github.com/cwh19870422/samstore-search)';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -237,14 +239,17 @@ async function main() {
 
   // 本週新品
   const since = daysAgo(NEW_DAYS - 1);
+  const RANK = { new: 0, back: 1, restock: 2, price: 3 };
   for (const h of Object.keys(events)) if (events[h].d < daysAgo(NEW_KEEP - 1)) delete events[h];
   const showable = (h, card) => card && card.t && card.img && card.min > 0 && state[h] && state[h].a === 1 && !state[h].m;
   const recent = Object.entries(events)
     .filter(([h, e]) => showable(h, e.card))
-    .sort((x, y) => y[1].d.localeCompare(x[1].d));
-  // 1. 最近 7 天的新品、補貨、重新上架、變價（全部列出）
-  const arrivals = recent.filter(([, e]) => e.d >= since).map(([h, e]) => ({ h, ...e.card }));
-  const thisWeek = arrivals.length;
+    // 日期新的排前面；同一天：新上架 → 重新上架 → 補貨 → 變價
+    .sort((x, y) => y[1].d.localeCompare(x[1].d) || (RANK[x[1].why] ?? 9) - (RANK[y[1].why] ?? 9));
+  // 1. 最近 7 天的新品、補貨、重新上架、變價（最多 NEW_MAX 個）
+  const week = recent.filter(([, e]) => e.d >= since);
+  const thisWeek = week.length;
+  const arrivals = week.slice(0, NEW_MAX).map(([h, e]) => ({ h, ...e.card }));
   const used = new Set(arrivals.map((x) => x.h));
   // 2. 不到 NEW_MIN 個：用 8～30 天前的變化補
   for (const [h, e] of recent) {
@@ -262,7 +267,7 @@ async function main() {
     }
   }
   console.log(`本週新品：今天新上架 ${evNew}、重新上架 ${evBack}、補貨 ${evRestock}、價格變動 ${evPrice}；` +
-    `最近 ${NEW_DAYS} 天有貨的 ${thisWeek} 個，補滿後共 ${arrivals.length} 個` + (baseline ? '' : '（第一次執行，先記錄狀態，明天起開始比較）'));
+    `最近 ${NEW_DAYS} 天有貨的 ${thisWeek} 個（最多放 ${NEW_MAX} 個），補滿後共 ${arrivals.length} 個` + (baseline ? '' : '（第一次執行，先記錄狀態，明天起開始比較）'));
   await fs.writeFile(NEW_STATE, '{"state":{\n' +
     Object.entries(state).map(([h, v]) => JSON.stringify(h) + ':' + JSON.stringify(v)).join(',\n') +
     '\n},"events":' + JSON.stringify(events) + '}\n');
