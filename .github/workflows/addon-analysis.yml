@@ -1,0 +1,30 @@
+name: 一次性 加購分析（結果加密）
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 讀 GA4
+        env:
+          GA4_KEY: ${{ secrets.GA4_KEY }}
+        run: node scripts/addon-analysis.mjs
+      - name: 加密（只有持有私鑰的人能打開）
+        run: |
+          mkdir enc
+          openssl rand -hex 32 > k.txt
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out.json -out enc/out.bin -pass file:k.txt
+          openssl pkeyutl -encrypt -pubin -inkey scripts/addon-pub.pem -in k.txt -out enc/k.bin
+          rm -f out.json k.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: enc
+          path: enc
+          retention-days: 1
