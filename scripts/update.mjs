@@ -9,6 +9,9 @@
 //   2. 新上架的商品：逐一打 /products/{handle}.json 取得商品名稱
 //   3. 舊商品：每天輪流重新檢查一部分（最久沒檢查的先），抓到改名
 //   4. 網站地圖裡已經沒有的商品（下架）：從清單移除
+//   5. 順便記下每個商品的庫存和價格（newarrivals-state.json），跟上一次比較，
+//      最近 7 天內「新上架、補貨（0 → 有貨）、隱藏後重新上架、價格變動」的
+//      商品，寫成 newarrivals.json 給官網「本週新品」頁使用
 //
 // 慢速：Cyberbiz 每秒請求太多次會回 429 並暫時擋掉，所以每次請求之間
 // 至少間隔 SAM_DELAY_MS 毫秒，遇到 429 就等 60 秒再試。
@@ -25,6 +28,9 @@ const MAX_MINUTES = Number(process.env.SAM_MAX_MINUTES || 60);  // 單次最多�
 const RETRY_WAIT_MS = Number(process.env.SAM_RETRY_WAIT_MS || 60000);
 const OUT = process.env.SAM_OUT || 'products.json';
 const META = process.env.SAM_META || 'meta.json';
+const NEW_STATE = process.env.SAM_NEW_STATE || 'newarrivals-state.json';
+const NEW_OUT = process.env.SAM_NEW_OUT || 'newarrivals.json';
+const NEW_DAYS = Number(process.env.SAM_NEW_DAYS || 7);   // 本週新品看最近幾天的變化
 const UA = 'samstore-search-updater (+https://github.com/cwh19870422/samstore-search)';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -69,8 +75,40 @@ function parseHandles(xml) {
   return out;
 }
 
+// 從商品資料整理出「狀態」（有沒有貨、價格）和「卡片」（官網商品卡要顯示的內容）
+function productInfo(j) {
+  const vs = Array.isArray(j.variants) ? j.variants : [];
+  const avail = vs.filter((v) => v.available);
+  const pool = (avail.length ? avail : vs).map((v) => Number(v.price)).filter((n) => n > 0);
+  const a = j.available && avail.length && !j.hide_price ? 1 : 0;
+  const p = pool.length ? Math.min(...pool) : 0;
+  const q = pool.length ? Math.max(...pool) : 0;
+  const fi = j.featured_image || (j.photo_urls && j.photo_urls[0]) || {};
+  const card = {
+    id: j.id,
+    t: String(j.title || '').trim(),
+    s: String(j.slogan || '').trim().slice(0, 60),
+    img: fi.large || fi.grande || fi.medium || fi.original || '',
+    min: p,
+    max: q,
+  };
+  return { a, p, q, card };
+}
+
+function daysAgo(n) {
+  const d = new Date(today + 'T00:00:00Z');
+  d.setUTCDate(d.getUTCDate() - n);
+  return d.toISOString().slice(0, 10);
+}
+
 async function main() {
   const prev = await readJson(OUT, { items: [] });
+  const ns = await readJson(NEW_STATE, { state: {}, events: {} });
+  const prevState = ns.state || {};
+  const events = ns.events || {};
+  const baseline = Object.keys(prevState).length > 0;   // 第一次跑還沒有「上一次」可以比較
+  const state = { ...prevState };
+  let evNew = 0, evBack = 0, evRestock = 0, evPrice = 0;
   const meta = await readJson(META, { checked: {} });
   const prevMap = new Map((prev.items || []).map(([t, h]) => [h, t]));
   const checked = meta.checked || {};
@@ -114,6 +152,20 @@ async function main() {
           if (prevMap.has(h) && prevMap.get(h) !== t) renamed++;
           titles.set(h, t);
           checked[h] = today;
+          // 本週新品：跟上一次的狀態比較
+          const info = productInfo(j);
+          const old = prevState[h];
+          let why = '';
+          if (!old) { if (!prevMap.has(h)) why = 'new'; }   // 商品清單裡本來就沒有＝新上架
+          else if (old.m) why = 'back';
+          else if (old.a === 0 && info.a === 1) why = 'restock';
+          else if (old.p !== info.p || old.q !== info.q) why = 'price';
+          if (why) {
+            events[h] = { d: today, why };
+            if (why === 'new') evNew++; else if (why === 'back') evBack++; else if (why === 'restock') evRestock++; else evPrice++;
+          }
+          if (events[h]) events[h].card = info.card;
+          state[h] = { a: info.a, p: info.p, q: info.q };
         }
       } catch { failed++; }
     } else if (res && res.status === 404) {
@@ -135,6 +187,15 @@ async function main() {
     if (t) items.push([t, h]);
   }
   for (const h of Object.keys(checked)) if (!inMap.has(h) || gone.has(h)) delete checked[h];
+  // 從官網消失的商品（隱藏或下架）：記下來，之後重新出現就算「重新上架」
+  for (const h of Object.keys(state)) {
+    if (!inMap.has(h) || gone.has(h)) {
+      state[h] = { ...state[h], m: state[h].m || today };
+      delete events[h];
+    }
+  }
+  // 消失超過一年的就不記了
+  for (const h of Object.keys(state)) if (state[h].m && state[h].m < daysAgo(365)) delete state[h];
 
   const removed = [...prevMap.keys()].filter((h) => !inMap.has(h) || gone.has(h)).length;
   console.log(`完成：清單 ${items.length} 個（新增 ${items.filter(([, h]) => !prevMap.has(h)).length}、改名 ${renamed}、下架 ${removed}、失敗 ${failed}）` +
@@ -157,6 +218,20 @@ async function main() {
     items.map((it) => JSON.stringify(it)).join(',\n') + '\n]}\n';
   await fs.writeFile(OUT, body);
   await fs.writeFile(META, JSON.stringify({ checked }, null, 0) + '\n');
+
+  // 本週新品
+  const since = daysAgo(NEW_DAYS - 1);
+  for (const h of Object.keys(events)) if (events[h].d < since) delete events[h];
+  const arrivals = Object.entries(events)
+    .filter(([h, e]) => e.card && e.card.t && e.card.img && state[h] && state[h].a === 1 && !state[h].m)
+    .sort((x, y) => y[1].d.localeCompare(x[1].d))
+    .map(([h, e]) => ({ h, ...e.card }));
+  console.log(`本週新品：今天新上架 ${evNew}、重新上架 ${evBack}、補貨 ${evRestock}、價格變動 ${evPrice}；` +
+    `最近 ${NEW_DAYS} 天有貨的共 ${arrivals.length} 個` + (baseline ? '' : '（第一次執行，先記錄狀態，明天起開始比較）'));
+  await fs.writeFile(NEW_STATE, '{"state":{\n' +
+    Object.entries(state).map(([h, v]) => JSON.stringify(h) + ':' + JSON.stringify(v)).join(',\n') +
+    '\n},"events":' + JSON.stringify(events) + '}\n');
+  await fs.writeFile(NEW_OUT, JSON.stringify({ v: 1, updated: new Date().toISOString(), items: arrivals }, null, 1) + '\n');
 }
 
 main().catch((e) => {

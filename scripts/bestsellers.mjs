@@ -116,6 +116,7 @@ function toCard(p, tag, blocked) {
     h: p.handle,
     id: p.id,
     t: String(p.title).trim(),
+    s: String(p.slogan || '').trim().slice(0, 60),   // 商品自己在後台設定的標語，官網商品卡會顯示
     img,
     min: Math.min(...prices),
     max: Math.max(...prices),
