@@ -80,7 +80,10 @@ function productInfo(j) {
   const vs = Array.isArray(j.variants) ? j.variants : [];
   const avail = vs.filter((v) => v.available);
   const pool = (avail.length ? avail : vs).map((v) => Number(v.price)).filter((n) => n > 0);
-  const a = j.available && avail.length && !j.hide_price ? 1 : 0;
+  // 有沒有貨：以庫存數量為準，所有款式加起來 1 個以上才算有貨
+  // （後台允許超賣、數量 0 仍顯示可購買的，也算缺貨）
+  const qty = vs.reduce((sum, v) => sum + (Number.isFinite(Number(v.inventory_quantity)) ? Math.max(0, Number(v.inventory_quantity)) : (v.available ? 1 : 0)), 0);
+  const a = j.available && avail.length && qty > 0 && !j.hide_price ? 1 : 0;
   const p = pool.length ? Math.min(...pool) : 0;
   const q = pool.length ? Math.max(...pool) : 0;
   const fi = j.featured_image || (j.photo_urls && j.photo_urls[0]) || {};
@@ -158,7 +161,7 @@ async function main() {
           let why = '';
           if (!old) { if (!prevMap.has(h)) why = 'new'; }   // 商品清單裡本來就沒有＝新上架
           else if (old.m) why = 'back';
-          else if (old.a === 0 && info.a === 1) why = 'restock';
+          else if (old.a === 0 && info.a === 1) why = 'restock';   // 數量 0 → 1 以上（有貨 → 0 不算）
           else if (old.p !== info.p || old.q !== info.q) why = 'price';
           if (why) {
             events[h] = { d: today, why };
