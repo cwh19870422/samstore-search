@@ -1,7 +1,43 @@
 {
  "v": 1,
- "updated": "2026-12-04T09:18:16.523Z",
+ "updated": "2026-12-05T02:32:43.303Z",
  "items": [
+  {
+   "h": "ford-明佳麗-黃鑽-aicd-護髮素-590g-550g-補充包",
+   "id": 60680752,
+   "t": "FORD 明佳麗 黃鑽 AICD 護髮素 590g / 550g 補充包",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgwNzUyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItNHV2NXNuXzVkYTdlOTk1OTliMmI3YWM5MDI4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=4857c8f751b182ea",
+   "min": 899,
+   "max": 899
+  },
+  {
+   "h": "ford-明佳麗-黃鑽-acid-洗髮精-600ml-580ml-補充包",
+   "id": 60680526,
+   "t": "FORD 明佳麗 黃鑽 ACID 洗髮精 600ml / 580ml 補充包",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgwNTI2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItdnZwYjMyX2M3ZWNkNjk1YjFiNGQ5NmQwZmNiLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=1559c310fd9ccc4c",
+   "min": 899,
+   "max": 899
+  },
+  {
+   "h": "ford-明佳麗-麗綺午茶髮粧系列-堅果花油修護-100ml",
+   "id": 60679807,
+   "t": "FORD 明佳麗 麗綺午茶髮粧系列 堅果花油 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc5ODA3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtMTJoeXU4OF9hOGY2OWI3NjY2ODdkYTNlYzI3Mi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=0d458c967fd03bdf",
+   "min": 615,
+   "max": 615
+  },
+  {
+   "h": "gucci-bloom-花悅女性淡香精-30ml-50ml-100ml",
+   "id": 60642360,
+   "t": "GUCCI BLOOM 花悅 女性淡香精 5ml / 30ml / 50ml / 100ml / TESTER",
+   "s": "花香調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMzYwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjUtMXJmemc2a18yOWM2MmQ2NzJjY2I5NjJmMGFlMy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d8f2879b19593a79",
+   "min": 435,
+   "max": 2850
+  },
   {
    "h": "sebastian-莎貝之聖-雪波定型霧-300ml",
    "id": 60641399,
@@ -181,42 +217,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcxNjIwMDIwLzE3ODc5MTAzMjZfN2IwNTQzYmI4MjgwODhkN2ZhYWYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=392e172eefd6945e",
    "min": 1280,
    "max": 1280
-  },
-  {
-   "h": "issey-miyake-三宅一生-一生之水-梨光瀲豔-女性淡香精-100ml",
-   "id": 71203058,
-   "t": "ISSEY MIYAKE 三宅一生 一生之水 梨光瀲豔 女性淡香精 100ml",
-   "s": "水生花香麝香調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcxMjAzMDU4LzE3ODY2MTQ4MTZfZjYwYTcxNzEwY2E1ODlhZjNiNjEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=d0fea8e217a4cf7e",
-   "min": 2550,
-   "max": 2550
-  },
-  {
-   "h": "furterer-萊法耶-雪亞脂柔馭抗躁髮浴-洗髮精-500ml",
-   "id": 71181108,
-   "t": "公司貨 FURTERER 萊法耶 雪亞脂柔馭抗躁髮浴 洗髮精 500ml 無矽靈",
-   "s": "適合乾燥髮質的洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcxMTgxMTA4LzE3ODY1MjYwMjdfNDAxY2EzNjVjYjFhMTI5NmE4YzkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=de6d090c5ab6afc3",
-   "min": 825,
-   "max": 825
-  },
-  {
-   "h": "loccitane-歐舒丹-簡約男士溫和去角質洗面乳-150ml",
-   "id": 71180656,
-   "t": "公司貨 L'OCCITANE 歐舒丹 簡約男士溫和去角質洗面乳 150ml",
-   "s": "控油洗面乳",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcxMTgwNjU2LzE3OTI0NzUzNTBfNzI2ODY1NzYyYTBiMWM2YzYzZTguanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=1b8fbc65b38710bc",
-   "min": 720,
-   "max": 720
-  },
-  {
-   "h": "wajass-威傑士-zero-及光彩染慕斯-150ml",
-   "id": 71151349,
-   "t": "WAJASS 威傑士 ZERO 極光彩染慕斯 150ml 去黃 矯色",
-   "s": "增色洗髮慕斯",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcxMTUxMzQ5LzE3ODY0NDcwNDJfMjRiMWE3MDA0NDA4Y2FiNTcyMjcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=337ebe6008209c1b",
-   "min": 319,
-   "max": 319
   }
  ]
 }
