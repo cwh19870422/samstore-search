@@ -12,6 +12,7 @@
 //      （標籤：大家都在搜），每 4 格穿插 1 個。
 //   3. 逐一確認官網商品還在、有貨、沒有隱藏價格，缺貨的跳過。
 //   4. bestsellers-blocklist.txt 裡列的商品（名稱包含那段字）永遠不排進來。
+//   5. 每天換順序：第 1–8、9–20、21–40 名各自在段內打散（依台北日期，每天不同）
 //
 // 安全與隱私：
 //   ・GA4 金鑰只從 GitHub Secret（環境變數 GA4_KEY）讀，不會印出來。
@@ -26,6 +27,7 @@ import crypto from 'node:crypto';
 const PROPERTY = process.env.GA4_PROPERTY || '386380328';
 const DAYS = Number(process.env.BEST_DAYS || 7);
 const TOTAL = Number(process.env.BEST_TOTAL || 40);
+const BANDS = [[0, 8], [8, 20], [20, 40]];   // 每天在這幾段內各自打散順序
 const SEARCH_EVERY = Number(process.env.BEST_SEARCH_EVERY || 4);  // 每幾格放 1 個「大家都在搜」
 const PER_KEYWORD = Number(process.env.BEST_PER_KEYWORD || 2);    // 每個搜尋字最多挑幾個商品
 const MIN_KEEP = Number(process.env.BEST_MIN_KEEP || 12);         // 有貨的商品少於這個數就不覆蓋
@@ -197,6 +199,18 @@ async function main() {
     if (!c && !wantSearch) c = await nextFrom(searchPicks, (h) => h, '大家都在搜', sRef);
     if (!c) break;
     cards.push(c);
+  }
+
+  // 每天換順序（分段打散）：第 1–8、9–20、21–40 名各自在段內洗牌，
+  // 用「台北日期」當種子，所以同一天怎麼跑都一樣，隔天就不同
+  const day = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
+  let seed = [...day].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) >>> 0, 7);
+  const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+  for (const [from, to] of BANDS) {
+    for (let i = Math.min(to, cards.length) - 1; i > from; i--) {
+      const j = from + Math.floor(rand() * (i - from + 1));
+      [cards[i], cards[j]] = [cards[j], cards[i]];
+    }
   }
 
   const hot = cards.filter((c) => c.tag === '本週熱銷').length;
