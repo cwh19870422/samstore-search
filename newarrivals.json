@@ -1,7 +1,79 @@
 {
  "v": 1,
- "updated": "2026-12-08T07:08:15.683Z",
+ "updated": "2026-12-09T04:48:41.840Z",
  "items": [
+  {
+   "h": "nook-平衡抑脂肌浴-洗髮精-500ml-1000ml-1-1-1",
+   "id": 60700906,
+   "t": "Nook 賦活能量肌浴 洗髮精 500ml / 1000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAwOTA2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTktMWhmdGp1eV85ZGI2MTgxMDU0ZWYzYTBiMTI3OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=4b94aeb14d54ed3d",
+   "min": 730,
+   "max": 730
+  },
+  {
+   "h": "nook-平衡抑脂肌浴-洗髮精-500ml-1000ml",
+   "id": 60700816,
+   "t": "Nook 平衡抑脂肌浴 洗髮精 500ml / 1000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAwODE2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTgtMWh2bDZxbV9jMjc5MmRlNzk5ZmNmNWJmNjk4YS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=f6fbea4fcdb427d3",
+   "min": 730,
+   "max": 730
+  },
+  {
+   "h": "furterer-複方精油煥能修護膜-500ml",
+   "id": 60695078,
+   "t": "FURTERER 萊法耶 複方精油煥能修護膜 髮膜 40ml / 500ml 頭皮頭髮",
+   "s": "頭皮髮絲 維他命敷膜",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1MDc4LzE3NzgyMjEwNzBfN2FiMDhiZDFmY2FkZTQxMzY5YTkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=5af2fca477f08212",
+   "min": 69,
+   "max": 1360
+  },
+  {
+   "h": "furterer-萊法耶-瓔珞木泉能髮浴-50ml-500ml",
+   "id": 60660571,
+   "t": "FURTERER 萊法耶 瓔珞木泉能髮浴 50ml / 500ml 洗髮精",
+   "s": "強韌豐厚 洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYwNTcxLzE3NzQ3ODA2NzlfMDQ3Y2E0ZjlhYWMxMTQzZTU0OTUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=8ca1c5ab246e0cbc",
+   "min": 69,
+   "max": 825
+  },
+  {
+   "h": "furterer-萊法耶-紫苑草舒緩髮浴",
+   "id": 60641059,
+   "t": "FURTERER 萊法耶 紫苑草舒緩髮浴 50ml / 500ml 涼感洗髮精",
+   "s": "敏感頭皮 洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU5LzE3NjIyNDg1MzZfZTdhYWU5N2MwODkxZWFhZjE1NDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=81c4f82a429b7d1f",
+   "min": 69,
+   "max": 825
+  },
+  {
+   "h": "furterer-萊法耶-三項森髮激活髮浴",
+   "id": 60641056,
+   "t": "FURTERER 萊法耶 三項森髮激活髮浴 500ml 洗髮精",
+   "s": "強化賦活髮根 洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU2LzE3NjIyNDg1OTlfODY1ZmU2ZDQ2MjQzNjY5YmY3OTQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=674559bc26bc17cb",
+   "min": 69,
+   "max": 825
+  },
+  {
+   "h": "furterer-萊法耶-複方精油養護髮浴-洗髮精-50ml-500ml",
+   "id": 60641055,
+   "t": "FURTERER 萊法耶 複方精油養護髮浴 洗髮精 50ml / 500ml",
+   "s": "強韌養髮 洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU1LzE3NjIyNDc1ODZfZGNiYWRlNDg2NWQ1ZWMzMTUzY2YuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=cde8e361df8214eb",
+   "min": 69,
+   "max": 825
+  },
+  {
+   "h": "lakme-萊肯-深度洗髮精-300ml",
+   "id": 60640894,
+   "t": "LAKME 萊肯 深度洗髮精 300ml / 1000ml 深層清潔",
+   "s": "深層清潔洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwODk0LzE3Njg4MTc3NjlfZmE0MmFiYWY4MDlkMDRkM2M0YTQucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6183530cdc287955",
+   "min": 1030,
+   "max": 1030
+  },
   {
    "h": "kiehls-契爾氏-金盞花精華修護化妝水-75ml-250ml-500ml-新版",
    "id": 60642678,
@@ -172,51 +244,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMzYwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjUtMXJmemc2a18yOWM2MmQ2NzJjY2I5NjJmMGFlMy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d8f2879b19593a79",
    "min": 435,
    "max": 2850
-  },
-  {
-   "h": "sebastian-莎貝之聖-雪波定型霧-300ml",
-   "id": 60641399,
-   "t": "SEBASTIAN 莎貝之聖 雪波定型霧 300ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMzk5LzE3OTYwMzQ2NTBfNjI4ZmMwM2JjZmJkYTRlOGFjODcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=bcabc05af27e60bd",
-   "min": 533,
-   "max": 533
-  },
-  {
-   "h": "歐舒丹-夜幕松林護手霜-150ml",
-   "id": 74305662,
-   "t": "LOCCITANE 歐舒丹 夜幕松林護手霜 150ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzc0MzA1NjYyLzE3OTU4NjQ4MTVfNzU3MDUzNWYyYjg0OWQxNGNjMmEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f39d0ae2615c41c7",
-   "min": 899,
-   "max": 899
-  },
-  {
-   "h": "loccitane-歐舒丹-櫻花淡香水-50ml",
-   "id": 60642665,
-   "t": "LOCCITANE 歐舒丹 櫻花淡香水 50ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjY1LzE3OTU3Njc0NDdfMmRkMDk0Zjc4Y2UxOWFkOWYyYTYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=ecf115ed95f3503d",
-   "min": 1590,
-   "max": 1590
-  },
-  {
-   "h": "loccitane-歐舒丹-櫻花身體乳-250ml",
-   "id": 60642658,
-   "t": "LOCCITANE 歐舒丹 櫻花身體乳 250ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjU4LzE3OTU3NjcxMTdfNzg1MDM3YzFjNjA0YTBjOGUwMzQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=3fd9c1238301b056",
-   "min": 819,
-   "max": 819
-  },
-  {
-   "h": "anna-sui-安娜蘇-童話彩虹獨角獸-淡香水-5ml",
-   "id": 73674936,
-   "t": "ANNA SUI 安娜蘇 童話彩虹獨角獸 淡香水 5ml (期限2027/06)",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzczNjc0OTM2LzE3OTQzMDU1NjFfNzI5ZjQ3OGM1MWM0Njg3MjRlNDQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=00c97ffa4e84d23c",
-   "min": 189,
-   "max": 189
   }
  ]
 }
