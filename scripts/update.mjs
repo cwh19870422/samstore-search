@@ -12,7 +12,7 @@
 //   5. 順便記下每個商品的庫存和價格（newarrivals-state.json），跟上一次比較，
 //      最近 7 天內「新上架、補貨（0 → 有貨）、隱藏後重新上架、價格變動」的
 //      商品，寫成 newarrivals.json 給官網「本週新品」頁使用；
-//      不到 24 個時，先用 30 天內的變化補，再用最近上架的商品（編號越大越新）補滿；
+//      不到 48 個時，先用 30 天內的變化補，再用最近上架的商品（編號越大越新）補滿到 48 個；
 //      最多 48 個（超過時，日期新的、新上架的優先）
 //
 // 慢速：Cyberbiz 每秒請求太多次會回 429 並暫時擋掉，所以每次請求之間
@@ -34,7 +34,7 @@ const NEW_STATE = process.env.SAM_NEW_STATE || 'newarrivals-state.json';
 const NEW_OUT = process.env.SAM_NEW_OUT || 'newarrivals.json';
 const NEW_DAYS = Number(process.env.SAM_NEW_DAYS || 7);   // 本週新品看最近幾天的變化
 const NEW_KEEP = Number(process.env.SAM_NEW_KEEP || 30);  // 不夠時，往前補到幾天內的變化
-const NEW_MIN = Number(process.env.SAM_NEW_MIN || 24);    // 本週新品至少顯示幾個，不夠就用最近上架的商品補滿
+const NEW_MIN = Number(process.env.SAM_NEW_MIN || 48);    // 本週新品至少顯示幾個，不夠就用 30 天內的變化、再用最近上架的商品補滿（跟最多一樣 = 每天固定 48 個）
 const NEW_MAX = Number(process.env.SAM_NEW_MAX || 48);    // 本週新品最多顯示幾個
 const UA = 'samstore-search-updater (+https://github.com/cwh19870422/samstore-search)';
 
