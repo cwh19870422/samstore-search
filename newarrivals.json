@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T09:04:46.941Z",
+ "updated": "2026-12-10T12:07:34.134Z",
  "items": [
   {
    "h": "英國-miller-harris-午後伯爵-洗髮精潤髮乳沐浴膠身體乳液-250ml-1",
@@ -102,6 +102,33 @@
    "max": 182
   },
   {
+   "h": "日本製-arimino-愛麗美娜-頭皮隔離油-150ml",
+   "id": 72716226,
+   "t": "日本製 ARIMINO 愛麗美娜 頭皮隔離油 150ml",
+   "s": "染燙前隔離液",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcyNzE2MjI2LzE3OTEyNzgxMjdfMGRlMDllMThjNmNiNjRkODM0ZDYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=db47dbafe551e4e5",
+   "min": 420,
+   "max": 420
+  },
+  {
+   "h": "arimino-愛麗美娜-雪巴-雙效鎖入護髮膜-60g-1000g",
+   "id": 70249534,
+   "t": "ARIMINO 愛麗美娜 雪巴 雙效鎖入護髮膜 60g / 1000g",
+   "s": "深層護髮膜",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcwMjQ5NTM0LzE3ODUyMzMyMjJfNGU2NDk2OTY2ZjU4OGJmNjRjOTYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=c094d44b08d06718",
+   "min": 249,
+   "max": 1330
+  },
+  {
+   "h": "nakano-中野製藥-肌活青春健髮露ex-200ml-三款可選-日本製",
+   "id": 60641554,
+   "t": "NAKANO 中野製藥 肌活健髮露EX 200ml 日本製",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNTU0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjktMWhxbGhuXzcwN2Q3ODBkMWZlYTE4ZDQzZGVjLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=76a4a638fc40ed2b",
+   "min": 1380,
+   "max": 1380
+  },
+  {
    "h": "hermes-愛馬仕-橘采星光女性淡香水-75ml-小香水",
    "id": 60651888,
    "t": "HERMES 愛馬仕 橘采星光 女性淡香水 7.5ml 小香水",
@@ -109,6 +136,24 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjUxODg4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTMxOTAtMXk5ODJ1Y19lYmVjZmZkOWMyMGFmNDEwZTIxZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=b2bbb75aa7141902",
    "min": 455,
    "max": 455
+  },
+  {
+   "h": "nakano-中野製藥-胭脂舞色-修護乳-柔順御用-500ml",
+   "id": 60670958,
+   "t": "NAKANO 中野製藥 胭脂舞色修護乳 柔順御用 400ml / 500ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjcwOTU4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtMXd0dWZ6YV83ODdhNTc1ZmFhMjQwYmM5ZWMxMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=797399842c7a7712",
+   "min": 999,
+   "max": 999
+  },
+  {
+   "h": "nakano-中野製藥-胭脂舞色-髮沐-洗髮-500ml",
+   "id": 60670926,
+   "t": "NAKANO 中野製藥 胭脂舞色髮沐 洗髮 400ml / 500ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjcwOTI2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMmtpamY2XzIxZGQ5MWM1YjRkNDNjYjdjNTA1LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=782af1be914e73c4",
+   "min": 749,
+   "max": 749
   },
   {
    "h": "nook-平衡抑脂肌浴-洗髮精-500ml-1000ml-1-1-1",
@@ -334,6 +379,60 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMzYwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjUtMXJmemc2a18yOWM2MmQ2NzJjY2I5NjJmMGFlMy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d8f2879b19593a79",
    "min": 435,
    "max": 2850
+  },
+  {
+   "h": "sebastian-莎貝之聖-雪波定型霧-300ml",
+   "id": 60641399,
+   "t": "SEBASTIAN 莎貝之聖 雪波定型霧 300ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMzk5LzE3OTYwMzQ2NTBfNjI4ZmMwM2JjZmJkYTRlOGFjODcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=bcabc05af27e60bd",
+   "min": 533,
+   "max": 533
+  },
+  {
+   "h": "歐舒丹-夜幕松林護手霜-150ml",
+   "id": 74305662,
+   "t": "LOCCITANE 歐舒丹 夜幕松林護手霜 150ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzc0MzA1NjYyLzE3OTU4NjQ4MTVfNzU3MDUzNWYyYjg0OWQxNGNjMmEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f39d0ae2615c41c7",
+   "min": 899,
+   "max": 899
+  },
+  {
+   "h": "loccitane-歐舒丹-櫻花淡香水-50ml",
+   "id": 60642665,
+   "t": "LOCCITANE 歐舒丹 櫻花淡香水 50ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjY1LzE3OTU3Njc0NDdfMmRkMDk0Zjc4Y2UxOWFkOWYyYTYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=ecf115ed95f3503d",
+   "min": 1590,
+   "max": 1590
+  },
+  {
+   "h": "loccitane-歐舒丹-櫻花身體乳-250ml",
+   "id": 60642658,
+   "t": "LOCCITANE 歐舒丹 櫻花身體乳 250ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjU4LzE3OTU3NjcxMTdfNzg1MDM3YzFjNjA0YTBjOGUwMzQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=3fd9c1238301b056",
+   "min": 819,
+   "max": 819
+  },
+  {
+   "h": "anna-sui-安娜蘇-童話彩虹獨角獸-淡香水-5ml",
+   "id": 73674936,
+   "t": "ANNA SUI 安娜蘇 童話彩虹獨角獸 淡香水 5ml (期限2027/06)",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzczNjc0OTM2LzE3OTQzMDU1NjFfNzI5ZjQ3OGM1MWM0Njg3MjRlNDQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=00c97ffa4e84d23c",
+   "min": 189,
+   "max": 189
+  },
+  {
+   "h": "lancome-蘭蔻-零粉感超持久粉底-spf48-pa-30ml",
+   "id": 73668474,
+   "t": "LANCOME 蘭蔻 零粉感超持久粉底 SPF48 PA+++ 30ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzczNjY4NDc0LzE3OTQzMDIzMjhfMmRjMTg1MGE5MzgwMjFlYmNiNzUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=ad4bacea92c530fe",
+   "min": 1680,
+   "max": 1680
   }
  ]
 }
