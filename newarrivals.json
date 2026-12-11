@@ -1,7 +1,133 @@
 {
  "v": 1,
- "updated": "2026-12-10T12:07:34.134Z",
+ "updated": "2026-12-11T10:27:55.625Z",
  "items": [
+  {
+   "h": "英國-bamford-天竺葵-洗髮露-沐浴露-潤髮乳-身體乳-飯店通路包裝",
+   "id": 60685521,
+   "t": "英國 BAMFORD 天竺葵 洗髮露 沐浴露 潤髮乳 身體乳 (飯店通路包裝)",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjg1NTIxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNDQtbDNhMTltXzA3OGUyY2JkOTk2Njc3MmMwZWVhLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=e15e1ca76a1719d4",
+   "min": 480,
+   "max": 530
+  },
+  {
+   "h": "nakano-中野製藥-沁透柔捲慕絲-tf弱-慕斯-200ml-1",
+   "id": 60681988,
+   "t": "NAKANO 中野製藥 沁透彈力慕絲 (sf強) 慕斯 200ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgxOTg4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtemhwNm9zX2EyYzljZWNlNjY2ZjYxY2I2OTE5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=4d95ad21fe7c8f0d",
+   "min": 455,
+   "max": 455
+  },
+  {
+   "h": "nakano-中野製藥-沁透柔捲慕絲-tf弱-慕斯-200ml",
+   "id": 60681964,
+   "t": "NAKANO 中野製藥 沁透柔捲慕絲 (tf弱) 慕斯 200ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgxOTY0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjUtMWgwdDdnM19mNGQ2YzJlMzgxNzVjY2YwNjhmNy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=dd86ea61e1b6df43",
+   "min": 455,
+   "max": 455
+  },
+  {
+   "h": "nakano-中野製藥-沁透保濕慕絲-慕斯-150ml",
+   "id": 60681923,
+   "t": "NAKANO 中野製藥 沁透保濕慕絲 慕斯 150ml 免沖洗護髮 無造型力",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgxOTIzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjYtenE5bDhuX2ZmYThjYjZlNTEyZTI1YmZhNjg2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=49c3e63599aa9d6a",
+   "min": 455,
+   "max": 455
+  },
+  {
+   "h": "nakano-中野製藥-礦岩凝土強塑炭泥-極強款-60ml",
+   "id": 60669861,
+   "t": "NAKANO 中野製藥 礦岩凝土強塑炭泥 極強款 60ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY5ODYxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMTJldnh6bl9hMjFmODU3MzIwMDZlZTE4ODc3Zi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=062ea070d45df0e9",
+   "min": 440,
+   "max": 440
+  },
+  {
+   "h": "clinique-倩碧-水磁場-100h活水循環保濕凝膠-50ml-125ml",
+   "id": 60642610,
+   "t": "CLINIQUE 倩碧 水磁場 100H活水循環保濕凝膠 50ml / 125ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjEwLzE3OTMzNDkzNzhfMDQ1NTYzMWI1ZGMwMDY2MmIzZDkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=707b28a7de465f6e",
+   "min": 699,
+   "max": 1370
+  },
+  {
+   "h": "milbon-哥德式-repair-潤活heat-護髮素-500g",
+   "id": 63086010,
+   "t": "MILBON 哥德式 REPAIR 潤活HEAT 護髮素 200g / 500g",
+   "s": "熱損傷護髮素",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYzMDg2MDEwLzE3NjUzNjI1NThfYjNlNjEwODFhODcxNTNhY2I5YTMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=023975a13d4de33a",
+   "min": 740,
+   "max": 1250
+  },
+  {
+   "h": "wahl8594",
+   "id": 60690009,
+   "t": "美國華爾 WAHL 五星傳奇無線電剪 LEGEND 8594 公司貨 電推 理髮器",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkwMDA5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjMtamVmMmZvXzgwNjA1YzUyNzdkZDFhMzgyMzczLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=28cf9da8d9efc691",
+   "min": 900,
+   "max": 5100
+  },
+  {
+   "h": "maison-margiela-慵懶周末-淡香水-100ml-1-1",
+   "id": 60663921,
+   "t": "Maison Margiela 壁爐火光 中性淡香水 7ml / 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzOTIxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDUtMXAzd2Vja19kZjgzZmEwMmQyMGFlOGMyOGRhZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=56ba1fecc8528405",
+   "min": 419,
+   "max": 419
+  },
+  {
+   "h": "maison-margiela-慵懶周末-淡香水",
+   "id": 60663893,
+   "t": "Maison Margiela 慵懶週末 淡香水 7ml / 30ml / 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzODkzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtdnFvMmxzXzE3ODQ2NjkyMDdmZjY3NzA4MDE4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=4b46a80207cbe076",
+   "min": 419,
+   "max": 1750
+  },
+  {
+   "h": "milbon-哥德式-潤活修護乳-細軟髮-一般粗硬髮-公司貨-120g",
+   "id": 60663823,
+   "t": "公司貨 MILBON 哥德式 潤活修護乳 120g 免沖洗 抗熱",
+   "s": "免沖洗護髮乳",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzODIzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgtMTU1azViel9iZjNkZTc5MWQ3OTBkM2Y4MzFlMS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d171e755d830df45",
+   "min": 849,
+   "max": 849
+  },
+  {
+   "h": "wahl-華爾-充電式-專業電剪-電推-理髮器-2520-小電剪-銀色-110-240v-全鋼刀頭-附兩種刀頭-座充",
+   "id": 60660319,
+   "t": "台灣公司貨 華爾 WAHL COLORSTYLE DUO 雙刃無線細修電剪 電推 電動理髮器 3031785",
+   "s": "雙刀頭細修小電剪",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYwMzE5LzE3OTY5NjgzNjZfNTVkOTM1ZTMxMTQ0MzViYTAxZTcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=2bf555752e568c2a",
+   "min": 2600,
+   "max": 2600
+  },
+  {
+   "h": "alterna-魚子豐盈洗髮露-魚子豐盈護髮劑-1000ml-公司貨",
+   "id": 60656633,
+   "t": "ALTERNA 魚子豐盈洗髮露 魚子豐盈護髮劑 1000ml 公司貨",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU2NjMzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjAtdmVlN3JiXzZhOTkzYzZhM2E5ODY4Njg1NGMwLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=bc7a9aebbd64d31f",
+   "min": 2199,
+   "max": 2260
+  },
+  {
+   "h": "maison-margiela-泡泡浴-淡香水-100ml",
+   "id": 60695706,
+   "t": "Maison Margiela 泡泡浴 淡香水 7ml / 100ml",
+   "s": "香調：西普花香調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1NzA2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTItMTlwZmxlNF8zMjE0ZjYxOWE3MWRlMjViMTA0MC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=735a51c3a3a35b93",
+   "min": 419,
+   "max": 2990
+  },
   {
    "h": "英國-miller-harris-午後伯爵-洗髮精潤髮乳沐浴膠身體乳液-250ml-1",
    "id": 60668116,
@@ -307,132 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1NDY4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjItMWY0bG41aV9mZmM1MGY5YTc0OTdkYzU0YTFmNC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=2c270e1b253693a6",
    "min": 3365,
    "max": 3365
-  },
-  {
-   "h": "reuzel-深藍豬-豬油-強力纖維級水性髮泥-95g",
-   "id": 60671108,
-   "t": "REUZEL 深藍豬 豬油 強力纖維級水性髮泥 95g",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjcxMTA4LzE3ODI0NjUwOTVfZTUyMDg1Y2ZiMmJmYWEzMDA2NzYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=3144dd6d6220d622",
-   "min": 550,
-   "max": 550
-  },
-  {
-   "h": "narciso-rodriguez-純粹繆思女性淡香精",
-   "id": 60648350,
-   "t": "Narciso 純粹繆思 女性淡香精 30ml / 50ml / 100ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ4MzUwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItdHQ3cG1jXzcxNGI4OTBlY2NlNzNkZDk2OGE2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=fd907e3a62055eb7",
-   "min": 2230,
-   "max": 2520
-  },
-  {
-   "h": "chloe-love-story-愛情故事女性淡香精-75ml-tester",
-   "id": 60641841,
-   "t": "Chloe LOVE STORY 愛情故事 女性淡香精 EDP 7.5ml / 20ml / 30ml / 50ml / 75ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODQxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktMWVhZnQ3eV84ODIzNWYwMDBjY2U2ZDc5N2NhYS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=e745cad1b1881c6a",
-   "min": 1980,
-   "max": 2320
-  },
-  {
-   "h": "issey-miyake-三宅一生-一生之水-牡丹-女性淡香水-100ml-tester",
-   "id": 60685616,
-   "t": "ISSEY MIYAKE 三宅一生 一生之水 牡丹 女性淡香水 100ml TESTER",
-   "s": "香調：木質花香調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjg1NjE2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtMzE1NDgtY3QxY2JjXzg4NWQ3NTI2NmI4ZWRiZDFjZTI3LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=3f32b42616683baf",
-   "min": 1550,
-   "max": 1550
-  },
-  {
-   "h": "ford-明佳麗-黃鑽-aicd-護髮素-590g-550g-補充包",
-   "id": 60680752,
-   "t": "FORD 明佳麗 黃鑽 AICD 護髮素 590g / 550g 補充包",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgwNzUyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItNHV2NXNuXzVkYTdlOTk1OTliMmI3YWM5MDI4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=4857c8f751b182ea",
-   "min": 899,
-   "max": 899
-  },
-  {
-   "h": "ford-明佳麗-黃鑽-acid-洗髮精-600ml-580ml-補充包",
-   "id": 60680526,
-   "t": "FORD 明佳麗 黃鑽 ACID 洗髮精 600ml / 580ml 補充包",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgwNTI2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItdnZwYjMyX2M3ZWNkNjk1YjFiNGQ5NmQwZmNiLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=1559c310fd9ccc4c",
-   "min": 899,
-   "max": 899
-  },
-  {
-   "h": "ford-明佳麗-麗綺午茶髮粧系列-堅果花油修護-100ml",
-   "id": 60679807,
-   "t": "FORD 明佳麗 麗綺午茶髮粧系列 堅果花油 100ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc5ODA3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtMTJoeXU4OF9hOGY2OWI3NjY2ODdkYTNlYzI3Mi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=0d458c967fd03bdf",
-   "min": 615,
-   "max": 615
-  },
-  {
-   "h": "gucci-bloom-花悅女性淡香精-30ml-50ml-100ml",
-   "id": 60642360,
-   "t": "GUCCI BLOOM 花悅 女性淡香精 5ml / 30ml / 50ml / 100ml / TESTER",
-   "s": "花香調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMzYwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjUtMXJmemc2a18yOWM2MmQ2NzJjY2I5NjJmMGFlMy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d8f2879b19593a79",
-   "min": 435,
-   "max": 2850
-  },
-  {
-   "h": "sebastian-莎貝之聖-雪波定型霧-300ml",
-   "id": 60641399,
-   "t": "SEBASTIAN 莎貝之聖 雪波定型霧 300ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMzk5LzE3OTYwMzQ2NTBfNjI4ZmMwM2JjZmJkYTRlOGFjODcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=bcabc05af27e60bd",
-   "min": 533,
-   "max": 533
-  },
-  {
-   "h": "歐舒丹-夜幕松林護手霜-150ml",
-   "id": 74305662,
-   "t": "LOCCITANE 歐舒丹 夜幕松林護手霜 150ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzc0MzA1NjYyLzE3OTU4NjQ4MTVfNzU3MDUzNWYyYjg0OWQxNGNjMmEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f39d0ae2615c41c7",
-   "min": 899,
-   "max": 899
-  },
-  {
-   "h": "loccitane-歐舒丹-櫻花淡香水-50ml",
-   "id": 60642665,
-   "t": "LOCCITANE 歐舒丹 櫻花淡香水 50ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjY1LzE3OTU3Njc0NDdfMmRkMDk0Zjc4Y2UxOWFkOWYyYTYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=ecf115ed95f3503d",
-   "min": 1590,
-   "max": 1590
-  },
-  {
-   "h": "loccitane-歐舒丹-櫻花身體乳-250ml",
-   "id": 60642658,
-   "t": "LOCCITANE 歐舒丹 櫻花身體乳 250ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjU4LzE3OTU3NjcxMTdfNzg1MDM3YzFjNjA0YTBjOGUwMzQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=3fd9c1238301b056",
-   "min": 819,
-   "max": 819
-  },
-  {
-   "h": "anna-sui-安娜蘇-童話彩虹獨角獸-淡香水-5ml",
-   "id": 73674936,
-   "t": "ANNA SUI 安娜蘇 童話彩虹獨角獸 淡香水 5ml (期限2027/06)",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzczNjc0OTM2LzE3OTQzMDU1NjFfNzI5ZjQ3OGM1MWM0Njg3MjRlNDQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=00c97ffa4e84d23c",
-   "min": 189,
-   "max": 189
-  },
-  {
-   "h": "lancome-蘭蔻-零粉感超持久粉底-spf48-pa-30ml",
-   "id": 73668474,
-   "t": "LANCOME 蘭蔻 零粉感超持久粉底 SPF48 PA+++ 30ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzczNjY4NDc0LzE3OTQzMDIzMjhfMmRjMTg1MGE5MzgwMjFlYmNiNzUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=ad4bacea92c530fe",
-   "min": 1680,
-   "max": 1680
   }
  ]
 }
