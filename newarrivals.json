@@ -1,7 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-11T10:27:55.625Z",
+ "updated": "2026-12-12T10:56:47.049Z",
  "items": [
+  {
+   "h": "mk-michael-kors-如此完美-女性淡香精-100ml",
+   "id": 70928363,
+   "t": "MK MICHAEL KORS 如此完美 女性淡香精 5ml / 100ml",
+   "s": "木質花香調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcwOTI4MzYzLzE3ODYwMTA3NTBfMmRjNGI3NDE2OTdlOThiODcwNjkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=5f3b035bae1404a6",
+   "min": 199,
+   "max": 199
+  },
+  {
+   "h": "shiseido-資生堂-面皰-洗面皂-75g",
+   "id": 62442809,
+   "t": "SHISEIDO 資生堂 面皰 洗面皂 75g",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyNDQyODA5LzE3NjQwNjg1NjFfZWYxMjMwMzczNzE2NmU4ZTY4NWIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=0abc07f70bf78af4",
+   "min": 125,
+   "max": 125
+  },
+  {
+   "h": "adidas-愛迪達-潔顏洗髮沐浴露-400ml-歐冠聯賽",
+   "id": 60660987,
+   "t": "Adidas 愛迪達 潔顏洗髮沐浴露 全身洗淨 400ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYwOTg3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjQtMTNnazJ4OV83ZjM3MzQ4MTg4ODY5MzdiNGVlOS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=007a88b47c7a7057",
+   "min": 123,
+   "max": 123
+  },
   {
    "h": "英國-bamford-天竺葵-洗髮露-沐浴露-潤髮乳-身體乳-飯店通路包裝",
    "id": 60685521,
@@ -363,15 +390,6 @@
    "max": 1550
   },
   {
-   "h": "adidas-愛迪達-潔顏洗髮沐浴露-400ml-歐冠聯賽",
-   "id": 60660987,
-   "t": "Adidas 愛迪達 潔顏洗髮沐浴露 全身洗淨 400ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYwOTg3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjQtMTNnazJ4OV83ZjM3MzQ4MTg4ODY5MzdiNGVlOS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=007a88b47c7a7057",
-   "min": 120,
-   "max": 120
-  },
-  {
    "h": "nesti-dante-那是堤義大利手工皂-尊寵-60週年-70週年-貝比系列-250g-四款可選",
    "id": 60643265,
    "t": "NESTI DANTE 那是堤義大利手工皂 尊寵 60週年 70週年 貝比系列 奢華辣木籽 250g",
@@ -388,15 +406,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODEzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtZmV6bGE3XzVlMTgzYTQ3MmY4YzMyNjYyZDIyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=c56cfbb4ce55c42b",
    "min": 499,
    "max": 499
-  },
-  {
-   "h": "shiseido-資生堂-面皰-洗面皂-75g",
-   "id": 62442809,
-   "t": "SHISEIDO 資生堂 面皰 洗面皂 75g",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyNDQyODA5LzE3NjQwNjg1NjFfZWYxMjMwMzczNzE2NmU4ZTY4NWIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=0abc07f70bf78af4",
-   "min": 135,
-   "max": 135
   },
   {
    "h": "義大利百年老牌-proraso-刮鬍泡-300ml-400ml-多款可選",
@@ -424,15 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMjk0LzE3OTY0NjY3MjdfMmVhMzMzNjBiNzFjOGJkNmY5MDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4d5ba9e01abe9393",
    "min": 109,
    "max": 4690
-  },
-  {
-   "h": "chloe-北國雪松-中性淡香精-edp",
-   "id": 60695468,
-   "t": "Chloe 北國雪松 中性淡香精 EDP 1.2ml / 50ml / 150ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1NDY4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjItMWY0bG41aV9mZmM1MGY5YTc0OTdkYzU0YTFmNC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=2c270e1b253693a6",
-   "min": 3365,
-   "max": 3365
   }
  ]
 }
