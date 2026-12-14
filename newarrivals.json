@@ -1,7 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-12T10:56:47.049Z",
+ "updated": "2026-12-14T09:19:39.225Z",
  "items": [
+  {
+   "h": "schwarzkopf-施華蔻-浮力霧-打底水-蓬蓬水-200ml",
+   "id": 60669139,
+   "t": "Schwarzkopf 施華蔻 浮力霧 200ml 打底水 蓬蓬水",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY5MTM5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMWhndHl3MF9iOGUzZmY2NDkxMDIyZDQyOGI4OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7ce9e226a1fd5001",
+   "min": 390,
+   "max": 390
+  },
+  {
+   "h": "nakano-中野製藥-肌活青春髮沐-洗髮精-500ml-油性頭皮用-日本製",
+   "id": 60641579,
+   "t": "NAKANO 中野製藥 髮沐 洗髮精 500ml / 1500ml (油性頭皮用) 日本製",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNTc5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtZ254eDVfZGExMTAzMzRhODhmYWQzNGZiOTIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=dca25f756371b8aa",
+   "min": 719,
+   "max": 1750
+  },
+  {
+   "h": "shiseido-資生堂-prior-染髮潤髮乳-染髮後護色髮膜-230g-三色可選",
+   "id": 60641316,
+   "t": "SHISEIDO 資生堂 PRIOR 染髮後護色髮膜 三色 230g",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMzE2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMjU5NDAtMWhpdnFxZF9lNGUxNzM0M2Y4MmNhMWUxODBjMy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=2a0fd690f558f88d",
+   "min": 469,
+   "max": 469
+  },
   {
    "h": "mk-michael-kors-如此完美-女性淡香精-100ml",
    "id": 70928363,
@@ -406,33 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODEzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtZmV6bGE3XzVlMTgzYTQ3MmY4YzMyNjYyZDIyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=c56cfbb4ce55c42b",
    "min": 499,
    "max": 499
-  },
-  {
-   "h": "義大利百年老牌-proraso-刮鬍泡-300ml-400ml-多款可選",
-   "id": 60658961,
-   "t": "義大利百年老牌 PRORASO 刮鬍泡 300ml / 400ml 多款可選",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU4OTYxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtOTUtem84a3kwXzc3NTgxNmVkNDczMDRjYjM1ZjA2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=53eac87e214dede0",
-   "min": 279,
-   "max": 299
-  },
-  {
-   "h": "ysl-慾望巴黎-女性淡香精-30ml-50ml-90ml-tester",
-   "id": 60675402,
-   "t": "YSL 慾望巴黎 女性淡香精 30ml / 50ml / 90ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc1NDAyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDUtMWJnNmM3ZV9jYzA0OTc1MDgzNmQ0OGNhMjFmMy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=50afab29876cfe52",
-   "min": 2090,
-   "max": 3380
-  },
-  {
-   "h": "dior-迪奧-jadore-真我宣言-女性淡香精-edp-1ml-30ml-50ml-100ml",
-   "id": 60642294,
-   "t": "Dior 迪奧 jadore 真我宣言 女性淡香精 EDP 1ml / 30ml / 50ml / 100ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMjk0LzE3OTY0NjY3MjdfMmVhMzMzNjBiNzFjOGJkNmY5MDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4d5ba9e01abe9393",
-   "min": 109,
-   "max": 4690
   }
  ]
 }
