@@ -1,7 +1,61 @@
 {
  "v": 1,
- "updated": "2026-12-14T09:19:39.225Z",
+ "updated": "2026-12-15T15:23:47.256Z",
  "items": [
+  {
+   "h": "earth",
+   "id": 74848895,
+   "t": "Earth 地球製藥ONPO溫泡碳酸溫泉入浴錠40g X20錠/盒",
+   "s": "溫泉入浴錠 20入",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzc0ODQ4ODk1LzE3OTcyNDYxNzFfYzU0YzQ3NWE3MDk0YWRhNjAxMDcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=13511f2a967f96cf",
+   "min": 299,
+   "max": 299
+  },
+  {
+   "h": "klorane-蔻蘿蘭-養髮洗髮精-400ml-2入組",
+   "id": 60642798,
+   "t": "KLORANE 蔻蘿蘭 養髮洗髮精 400ml *2入組",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNzk4LzE3NzQzNTE1MDFfOTQyOWE3ZDcyMTViOWI1NWNjMTcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=465faddfedcab62b",
+   "min": 738,
+   "max": 738
+  },
+  {
+   "h": "ionic-艾爾妮可-一點靈-1000ml",
+   "id": 60641476,
+   "t": "IONIC 艾爾妮可 一點靈 1000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNDc2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtOTZscXkwX2IyZWQ3NjI3NDk5ZmIyMDU3ZjA4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=8a715f1b56a5904c",
+   "min": 1050,
+   "max": 1050
+  },
+  {
+   "h": "biore1",
+   "id": 72189713,
+   "t": "KAO 花王 Biore The Hand 高級香氛 洗手慕斯 280ml",
+   "s": "高級香氛 洗手慕斯",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcyMTg5NzEzLzE3ODkwMjc1NjFfZDZlNmRiMjc1YThmNTNjZTAyMmMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=0fc68e854b5f9f84",
+   "min": 215,
+   "max": 245
+  },
+  {
+   "h": "juejing7",
+   "id": 60696464,
+   "t": "JueJing 蕨淨森林 皇冠經典潤澤洗髮露 洗髮精 1000ml / 4000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk2NDY0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjAtdzZwZjhnXzJkZTMzY2MzOThmY2U4MDFiY2E2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=f99aa41949d9e69d",
+   "min": 1050,
+   "max": 2650
+  },
+  {
+   "h": "molton-brown-英國皇室品牌-摩頓布朗沐浴精-300ml-多款可選",
+   "id": 60643597,
+   "t": "英國皇室品牌 MOLTON BROWN 摩頓布朗沐浴精 300ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzNTk3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjQteTI2dmI4X2FjZWNlYzcwZmZlOWUzYjkyYmQxLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=042f26eec36d10c1",
+   "min": 849,
+   "max": 879
+  },
   {
    "h": "schwarzkopf-施華蔻-浮力霧-打底水-蓬蓬水-200ml",
    "id": 60669139,
@@ -379,60 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU5LzE3NjIyNDg1MzZfZTdhYWU5N2MwODkxZWFhZjE1NDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=81c4f82a429b7d1f",
    "min": 69,
    "max": 825
-  },
-  {
-   "h": "furterer-萊法耶-三項森髮激活髮浴",
-   "id": 60641056,
-   "t": "FURTERER 萊法耶 三項森髮激活髮浴 500ml 洗髮精",
-   "s": "強化賦活髮根 洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU2LzE3NjIyNDg1OTlfODY1ZmU2ZDQ2MjQzNjY5YmY3OTQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=674559bc26bc17cb",
-   "min": 69,
-   "max": 825
-  },
-  {
-   "h": "furterer-萊法耶-複方精油養護髮浴-洗髮精-50ml-500ml",
-   "id": 60641055,
-   "t": "FURTERER 萊法耶 複方精油養護髮浴 洗髮精 50ml / 500ml",
-   "s": "強韌養髮 洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU1LzE3NjIyNDc1ODZfZGNiYWRlNDg2NWQ1ZWMzMTUzY2YuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=cde8e361df8214eb",
-   "min": 69,
-   "max": 825
-  },
-  {
-   "h": "lakme-萊肯-深度洗髮精-300ml",
-   "id": 60640894,
-   "t": "LAKME 萊肯 深度洗髮精 300ml / 1000ml 深層清潔",
-   "s": "深層清潔洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwODk0LzE3Njg4MTc3NjlfZmE0MmFiYWY4MDlkMDRkM2M0YTQucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6183530cdc287955",
-   "min": 1030,
-   "max": 1030
-  },
-  {
-   "h": "kiehls-契爾氏-金盞花精華修護化妝水-75ml-250ml-500ml-新版",
-   "id": 60642678,
-   "t": "KIEHL'S 契爾氏 金盞花精華修護化妝水 75ml / 250ml / 500ml (新版)",
-   "s": "2025年 全新升級",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjc4LzE3NzU0NTYxMjJfN2YxOGE5ZDk4N2E1NjVlMTU2NjEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=d5766dea4429f0ca",
-   "min": 229,
-   "max": 1550
-  },
-  {
-   "h": "nesti-dante-那是堤義大利手工皂-尊寵-60週年-70週年-貝比系列-250g-四款可選",
-   "id": 60643265,
-   "t": "NESTI DANTE 那是堤義大利手工皂 尊寵 60週年 70週年 貝比系列 奢華辣木籽 250g",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMjY1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItMTlibjlmNV9iNjFiMzM1MWRmY2I2NjgzM2Q3ZC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a7363f9f95229b5a",
-   "min": 179,
-   "max": 179
-  },
-  {
-   "h": "elizabeth-arden-伊麗莎白雅頓-綠茶中性淡香水-30ml-100ml-tester",
-   "id": 60641813,
-   "t": "ARDEN 雅頓 綠茶中性淡香水 30ml / 50ml / 100ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODEzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtZmV6bGE3XzVlMTgzYTQ3MmY4YzMyNjYyZDIyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=c56cfbb4ce55c42b",
-   "min": 499,
-   "max": 499
   }
  ]
 }
