@@ -1,7 +1,52 @@
 {
  "v": 1,
- "updated": "2026-12-15T15:23:47.256Z",
+ "updated": "2026-12-16T09:37:51.299Z",
  "items": [
+  {
+   "h": "ysl-y-男性淡香精-edp-60ml-100ml",
+   "id": 60700271,
+   "t": "YSL Y 男性淡香精 EDP 60ml / 100ml",
+   "s": "木質柑苔調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAwMjcxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjMtMTQ3Y3UzdV85YTFlNTUwNTJlMjI2NWY2MmM2OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=cb2e3e4215c9257f",
+   "min": 2350,
+   "max": 2350
+  },
+  {
+   "h": "ubersuave-volumizing-clay-pomade-豐盈髮泥-100ml",
+   "id": 60678395,
+   "t": "UBERSUAVE Volumizing Clay Pomade 豐盈髮泥 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc4Mzk1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDUtMWNjZ3dudF9lMjYzYjIwNDg5NWQzNDdhM2QzZC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=78210731c494d3f3",
+   "min": 419,
+   "max": 419
+  },
+  {
+   "h": "京喚羽-tokio-ie-喚羽凝脂-護髮素-400g-700g",
+   "id": 60664016,
+   "t": "京喚羽 TOKIO IE 喚羽凝脂 護髮素 400g / 700g",
+   "s": "一般受損髮 護髮素",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY0MDE2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMXk1cWdsMF9iYmQ0OTFiZDFlOWJkYWJhMDg5Ny5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a94d165a00ab50c1",
+   "min": 1450,
+   "max": 2300
+  },
+  {
+   "h": "義大利百年老牌-proraso-鬍後水-修容露-100ml",
+   "id": 60658983,
+   "t": "義大利百年老牌 PRORASO 鬍後水 修容露 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU4OTgzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtMTNnaDVxb19kZmJhYjI3MmIzMWVmMzUyZGNkNC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=eb56ba0fc6dd0701",
+   "min": 389,
+   "max": 389
+  },
+  {
+   "h": "keune-肯葳-1922紳藍系列-消光髮泥-75ml",
+   "id": 60651963,
+   "t": "KEUNE 肯葳 1922紳藍系列 消光髮泥 75ml",
+   "s": "霧面髮泥 定型10 / 光澤2",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjUxOTYzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTMtYzBsc21lX2ZkOTE4OGNmOGQxOTQ4YjQ0YmNiLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=65e15364b0d5117a",
+   "min": 506,
+   "max": 506
+  },
   {
    "h": "earth",
    "id": 74848895,
@@ -302,7 +347,7 @@
   {
    "h": "τom-ford-oud-wood-神秘東方烏木-淡香精-edp-50ml-100ml",
    "id": 60689748,
-   "t": "ΤOM FORD OUD WOOD 神秘東方烏木 淡香精 EDP 2ml / 50ml / 100ml / 禮盒",
+   "t": "TOM FORD OUD WOOD 神秘東方烏木 淡香精 EDP 2ml / 50ml / 100ml / 禮盒",
    "s": "",
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjg5NzQ4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjgtMTNpZHZpbV82ZWM5YjJhYWM0YzVhYWNmMTVkMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=4edf0f79cd44873a",
    "min": 6450,
@@ -388,51 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjcwOTI2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMmtpamY2XzIxZGQ5MWM1YjRkNDNjYjdjNTA1LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=782af1be914e73c4",
    "min": 749,
    "max": 749
-  },
-  {
-   "h": "nook-平衡抑脂肌浴-洗髮精-500ml-1000ml-1-1-1",
-   "id": 60700906,
-   "t": "Nook 賦活能量肌浴 洗髮精 500ml / 1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAwOTA2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTktMWhmdGp1eV85ZGI2MTgxMDU0ZWYzYTBiMTI3OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=4b94aeb14d54ed3d",
-   "min": 730,
-   "max": 730
-  },
-  {
-   "h": "nook-平衡抑脂肌浴-洗髮精-500ml-1000ml",
-   "id": 60700816,
-   "t": "Nook 平衡抑脂肌浴 洗髮精 500ml / 1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAwODE2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTgtMWh2bDZxbV9jMjc5MmRlNzk5ZmNmNWJmNjk4YS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=f6fbea4fcdb427d3",
-   "min": 730,
-   "max": 730
-  },
-  {
-   "h": "furterer-複方精油煥能修護膜-500ml",
-   "id": 60695078,
-   "t": "FURTERER 萊法耶 複方精油煥能修護膜 髮膜 40ml / 500ml 頭皮頭髮",
-   "s": "頭皮髮絲 維他命敷膜",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1MDc4LzE3NzgyMjEwNzBfN2FiMDhiZDFmY2FkZTQxMzY5YTkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=5af2fca477f08212",
-   "min": 69,
-   "max": 1360
-  },
-  {
-   "h": "furterer-萊法耶-瓔珞木泉能髮浴-50ml-500ml",
-   "id": 60660571,
-   "t": "FURTERER 萊法耶 瓔珞木泉能髮浴 50ml / 500ml 洗髮精",
-   "s": "強韌豐厚 洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYwNTcxLzE3NzQ3ODA2NzlfMDQ3Y2E0ZjlhYWMxMTQzZTU0OTUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=8ca1c5ab246e0cbc",
-   "min": 69,
-   "max": 825
-  },
-  {
-   "h": "furterer-萊法耶-紫苑草舒緩髮浴",
-   "id": 60641059,
-   "t": "FURTERER 萊法耶 紫苑草舒緩髮浴 50ml / 500ml 涼感洗髮精",
-   "s": "敏感頭皮 洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU5LzE3NjIyNDg1MzZfZTdhYWU5N2MwODkxZWFhZjE1NDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=81c4f82a429b7d1f",
-   "min": 69,
-   "max": 825
   }
  ]
 }
