@@ -1,7 +1,25 @@
 {
  "v": 1,
- "updated": "2026-12-16T09:37:51.299Z",
+ "updated": "2026-12-17T01:38:32.767Z",
  "items": [
+  {
+   "h": "shiseido-資生堂-心機眉筆ex-筆芯-gy921",
+   "id": 74879510,
+   "t": "SHISEIDO 資生堂 心機眉筆EX (筆芯) GY921",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzc0ODc5NTEwLzE3OTc0MjAyMTBfYWNlNDZiYzAyMjFiYjk4YWYwZjYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7f1c27ee6123dca4",
+   "min": 219,
+   "max": 219
+  },
+  {
+   "h": "goldwell-歌薇-水感60秒髮膜-200ml-500ml",
+   "id": 60640909,
+   "t": "GOLDWELL 歌薇 水感60秒髮膜 200ml / 500ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTA5LzE3OTE5NzY1MzlfNDUyOWUxZTAwMDgwZGQ2ODFmYTcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=fe14f5b777b7773d",
+   "min": 545,
+   "max": 1150
+  },
   {
    "h": "ysl-y-男性淡香精-edp-60ml-100ml",
    "id": 60700271,
@@ -415,24 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjUxODg4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTMxOTAtMXk5ODJ1Y19lYmVjZmZkOWMyMGFmNDEwZTIxZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=b2bbb75aa7141902",
    "min": 455,
    "max": 455
-  },
-  {
-   "h": "nakano-中野製藥-胭脂舞色-修護乳-柔順御用-500ml",
-   "id": 60670958,
-   "t": "NAKANO 中野製藥 胭脂舞色修護乳 柔順御用 400ml / 500ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjcwOTU4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtMXd0dWZ6YV83ODdhNTc1ZmFhMjQwYmM5ZWMxMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=797399842c7a7712",
-   "min": 999,
-   "max": 999
-  },
-  {
-   "h": "nakano-中野製藥-胭脂舞色-髮沐-洗髮-500ml",
-   "id": 60670926,
-   "t": "NAKANO 中野製藥 胭脂舞色髮沐 洗髮 400ml / 500ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjcwOTI2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMmtpamY2XzIxZGQ5MWM1YjRkNDNjYjdjNTA1LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=782af1be914e73c4",
-   "min": 749,
-   "max": 749
   }
  ]
 }
