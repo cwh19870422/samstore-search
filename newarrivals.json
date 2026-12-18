@@ -1,7 +1,52 @@
 {
  "v": 1,
- "updated": "2026-12-17T23:30:25.677Z",
+ "updated": "2026-12-18T23:32:10.120Z",
  "items": [
+  {
+   "h": "maison-margiela-慵懶周末-淡香水",
+   "id": 60663893,
+   "t": "Maison Margiela 慵懶週末 淡香水 7ml / 30ml / 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzODkzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtdnFvMmxzXzE3ODQ2NjkyMDdmZjY3NzA4MDE4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=4b46a80207cbe076",
+   "min": 2750,
+   "max": 2750
+  },
+  {
+   "h": "ysl-libre-自由不羈-女性淡香精",
+   "id": 60662232,
+   "t": "YSL LIBRE 自由不羈 女性淡香精 7.5ml / 30ml / 50ml / 90ml / 禮盒",
+   "s": "東方花香調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYyMjMyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTctMW55aWQ3bl83YzcwNDFmYTlkMzYwMGFkNmU5Yy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d3fee9dc3f30f343",
+   "min": 2890,
+   "max": 2890
+  },
+  {
+   "h": "diamond-2100-豬鬃-拉直梳-圓形離子梳-半圓夾梳-夾直梳-夾梳-尾端可扣合-直捲兩用-黑色-白色",
+   "id": 60644813,
+   "t": "DIAMOND 2100 豬鬃 拉直梳 圓形離子梳 半圓夾梳  夾直梳 夾梳 尾端可扣合  直捲兩用 黑色 / 米色",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ0ODEzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTUtMWd0N2ZtZl85ZWQ1MDk1NThkOTdhODVmYWI0Mi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=565f7b3fc21c6441",
+   "min": 290,
+   "max": 290
+  },
+  {
+   "h": "日本品牌-troman-純棉-素面四角褲-單入裝-男性-平口褲-男內褲-料感柔軟服貼-前面有開口",
+   "id": 60657186,
+   "t": "日本品牌 TROMAN 純棉 素面四角褲 單入裝 男性 平口褲 男內褲 （料感柔軟服貼） 前面有開口",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU3MTg2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktNWFqeDZxX2IwMDYzYTVkNzg1MDA1Mzc0NTE5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=e414d18af73e98e1",
+   "min": 179,
+   "max": 179
+  },
+  {
+   "h": "日本-froman-超舒適-純棉-四角褲-單入裝-男性-平口褲-男內褲-料感較挺-m",
+   "id": 60657166,
+   "t": "日本品牌 TROMAN  純棉 格紋四角褲  單入裝  男性 平口褲 男內褲 （料感較挺） 前面有開口",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU3MTY2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDctYjkwM3hsX2E1MTZmMDkyNTFlZjZiOTZmODI2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=6b0aeb8420bd7cf8",
+   "min": 149,
+   "max": 149
+  },
   {
    "h": "shiseido-資生堂-心機眉筆ex-筆芯-gy921",
    "id": 74879510,
@@ -318,15 +363,6 @@
    "max": 419
   },
   {
-   "h": "maison-margiela-慵懶周末-淡香水",
-   "id": 60663893,
-   "t": "Maison Margiela 慵懶週末 淡香水 7ml / 30ml / 100ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzODkzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtdnFvMmxzXzE3ODQ2NjkyMDdmZjY3NzA4MDE4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=4b46a80207cbe076",
-   "min": 419,
-   "max": 1750
-  },
-  {
    "h": "milbon-哥德式-潤活修護乳-細軟髮-一般粗硬髮-公司貨-120g",
    "id": 60663823,
    "t": "公司貨 MILBON 哥德式 潤活修護乳 120g 免沖洗 抗熱",
@@ -397,42 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY0ODQyNzY4LzE3Njg1NjI0NzRfNGEyOTNlMDQyMzNlZGQ2NjkwNzguanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=23e51e8654c1dad3",
    "min": 2450,
    "max": 2450
-  },
-  {
-   "h": "issey-miyake-三宅一生-一生之鹽-淡香精-edp-50ml-100ml",
-   "id": 62818351,
-   "t": "ISSEY MIYAKE 三宅一生 一生之鹽 淡香精 EDP 50ml / 100ml / TESTER",
-   "s": "海洋木質調、東方調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyODE4MzUxLzE3NjQ4MzEzMTZfMDNlODE4MTZlZDdhZDkxNWFlZWQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4d12afcffa681c45",
-   "min": 1610,
-   "max": 2060
-  },
-  {
-   "h": "loreal-萊雅-無限豐盈慕斯pro-200ml",
-   "id": 60698850,
-   "t": "LOREAL 萊雅 無限豐盈慕斯 PRO 200ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk4ODUwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjEtaTFjOHdmXzBhODZjODEzOTQzYmY4NzBkZjkyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=a1cb73c23cda9806",
-   "min": 439,
-   "max": 439
-  },
-  {
-   "h": "issey-miyake-三宅一生-一生之鹽-淡香水-edt-50ml-100ml-tester",
-   "id": 60693772,
-   "t": "ISSEY MIYAKE 三宅一生 一生之鹽 淡香水 EDT 50ml / 100ml / TESTER",
-   "s": "海洋木質調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkzNzcyLzE3NjQyMzY2MDRfZWY5ZGI1MTgxZWYzZjM4MjY3MDQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=2d259b1cd7456c46",
-   "min": 1385,
-   "max": 1899
-  },
-  {
-   "h": "τom-ford-oud-wood-神秘東方烏木-淡香精-edp-50ml-100ml",
-   "id": 60689748,
-   "t": "TOM FORD OUD WOOD 神秘東方烏木 淡香精 EDP 2ml / 50ml / 100ml / 禮盒",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjg5NzQ4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjgtMTNpZHZpbV82ZWM5YjJhYWM0YzVhYWNmMTVkMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=4edf0f79cd44873a",
-   "min": 6450,
-   "max": 6450
   }
  ]
 }
