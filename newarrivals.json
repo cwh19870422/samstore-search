@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-22T02:10:31.335Z",
+ "updated": "2026-12-23T00:34:06.517Z",
  "items": [
   {
    "h": "versace-凡賽斯-狄倫粉萌-女性淡香精-5ml-30ml-50ml",
@@ -21,6 +21,15 @@
    "max": 1450
   },
   {
+   "h": "kms-極致復活素-125ml",
+   "id": 60640651,
+   "t": "KMS 極致復活素 125ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwNjUxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtODgtMWRxenpoOV8zMGIwZWJiMTRjNWFmMTBiYmNjNS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=244c125273904e8b",
+   "min": 639,
+   "max": 639
+  },
+  {
    "h": "kose-高絲-natu-savon-植物性滋潤沐浴乳-500ml-蜂蜜柚子香",
    "id": 60655546,
    "t": "KOSE 高絲 植物性滋潤沐浴乳 500ml 蜂蜜柚子香",
@@ -28,6 +37,33 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU1NTQ2LzE3ODkzNzc5MjRfNTQzOGI2ZmZiN2ZhOTkxZjRmMzEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=041480515ded5e39",
    "min": 250,
    "max": 250
+  },
+  {
+   "h": "issey-miyake-三宅一生-一生之鹽-香精-parfum-100ml",
+   "id": 73019116,
+   "t": "ISSEY MIYAKE 三宅一生 一生之鹽 香精 PARFUM 100ml",
+   "s": "海洋木質調、東方調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzczMDE5MTE2LzE3OTIyMjAyMDRfNDg0YjQ5YmI3OTYzZjM1YWZlZjYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4bd89420b4eff991",
+   "min": 2480,
+   "max": 2480
+  },
+  {
+   "h": "goldwell-歌薇-光纖重建劑-18ml",
+   "id": 60640913,
+   "t": "GOLDWELL 歌薇 光纖重建劑 去黃 矯色 18ml 單罐",
+   "s": "矯色 免沖洗護髮",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTEzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTMtMXA5cjByZ19lNTZmOGMxZTdlZmMxMTBlMmI5Yi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=204a1acbd75c09ff",
+   "min": 129,
+   "max": 129
+  },
+  {
+   "h": "loreal-萊雅-新絕色漾彩護色洗髮乳-1500ml-附壓頭",
+   "id": 60640572,
+   "t": "LOREAL 萊雅 飽和護色洗髮乳 300ml / 500ml / 1500ml",
+   "s": "護色洗髮乳",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwNTcyLzE3NzIxOTA0MTRfZDQ3ZmNjMzMxMGNjNTFiYzI4NzUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=5e55412317894902",
+   "min": 699,
+   "max": 1119
   },
   {
    "h": "molton-brown-英國皇室品牌-摩頓布朗沐浴精-300ml-多款可選",
@@ -397,42 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY5ODYxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMTJldnh6bl9hMjFmODU3MzIwMDZlZTE4ODc3Zi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=062ea070d45df0e9",
    "min": 440,
    "max": 440
-  },
-  {
-   "h": "milbon-哥德式-repair-潤活heat-護髮素-500g",
-   "id": 63086010,
-   "t": "MILBON 哥德式 REPAIR 潤活HEAT 護髮素 200g / 500g",
-   "s": "熱損傷護髮素",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYzMDg2MDEwLzE3NjUzNjI1NThfYjNlNjEwODFhODcxNTNhY2I5YTMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=023975a13d4de33a",
-   "min": 740,
-   "max": 1250
-  },
-  {
-   "h": "wahl8594",
-   "id": 60690009,
-   "t": "美國華爾 WAHL 五星傳奇無線電剪 LEGEND 8594 公司貨 電推 理髮器",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkwMDA5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjMtamVmMmZvXzgwNjA1YzUyNzdkZDFhMzgyMzczLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=28cf9da8d9efc691",
-   "min": 900,
-   "max": 5100
-  },
-  {
-   "h": "maison-margiela-慵懶周末-淡香水-100ml-1-1",
-   "id": 60663921,
-   "t": "Maison Margiela 壁爐火光 中性淡香水 7ml / 100ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzOTIxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDUtMXAzd2Vja19kZjgzZmEwMmQyMGFlOGMyOGRhZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=56ba1fecc8528405",
-   "min": 419,
-   "max": 419
-  },
-  {
-   "h": "milbon-哥德式-潤活修護乳-細軟髮-一般粗硬髮-公司貨-120g",
-   "id": 60663823,
-   "t": "公司貨 MILBON 哥德式 潤活修護乳 120g 免沖洗 抗熱",
-   "s": "免沖洗護髮乳",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzODIzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgtMTU1azViel9iZjNkZTc5MWQ3OTBkM2Y4MzFlMS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d171e755d830df45",
-   "min": 849,
-   "max": 849
   }
  ]
 }
