@@ -1,7 +1,25 @@
 {
  "v": 1,
- "updated": "2026-12-26T00:08:51.579Z",
+ "updated": "2026-12-26T23:29:16.969Z",
  "items": [
+  {
+   "h": "mikimoto-御木本-精華護唇膏-21g",
+   "id": 60642637,
+   "t": "MIKIMOTO 御木本 精華護唇膏 2.1g",
+   "s": "豐潤光澤護唇膏",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjM3LzE3OTgyODM2ODVfYTIxNjI0YjI3NjIyNjVjMWZjNDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=2d713af3d149f940",
+   "min": 599,
+   "max": 665
+  },
+  {
+   "h": "mikimoto-mc-御木本-珍珠光蜜粉盒-含粉撲-空盒不含蜜粉",
+   "id": 60642612,
+   "t": "MIKIMOTO 御木本 月珍珠蜜粉盒 附專用粉撲 (空盒/不含蜜粉)",
+   "s": "蜜粉空盒",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjEyLzE3OTgyODI0MTFfYjRlNzk3MGI4N2RjZGU4ZjAzYjYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4a906a58e66f2c0c",
+   "min": 459,
+   "max": 459
+  },
   {
    "h": "issey-miyake-三宅一生-一生之鹽-香精-parfum-50ml-100ml",
    "id": 73019116,
@@ -61,7 +79,7 @@
    "id": 60643305,
    "t": "ARSOA 安露莎 淨白活膚蜜皂 環保精裝 無外盒 70g / 135g  日本製",
    "s": "洗臉肥皂",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzA1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtODYtN2w1andfMzQzZjMxNjcxYjczNDRmZTY2NGEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=050f83629d254053",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzA1LzE3OTgyNjE4OThfY2E5YzAxM2YzNzRkODIzZGI4NTkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=643f440a99983be2",
    "min": 70,
    "max": 699
   },
@@ -415,24 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzNTExLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgtMWs1bzlja180MjZmYjRhMjJlNWJiMGRmNDY1Yy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=9fda77e4b209827f",
    "min": 399,
    "max": 399
-  },
-  {
-   "h": "kerastase-卡詩-黑鑽逆時髮浴-1000ml-附壓頭",
-   "id": 60640605,
-   "t": "KERASTASE 卡詩 黑鑽逆時髮浴 250ml / 1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwNjA1LzE3NjUzNTA0ODJfMmVlZTk0NmJlMzhkOGI4OWFmYjcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=85dcc910bbb6b884",
-   "min": 1160,
-   "max": 1160
-  },
-  {
-   "h": "ysl-y-男性淡香精-edp-60ml-100ml",
-   "id": 60700271,
-   "t": "YSL Y 男性淡香精 EDP 60ml / 100ml",
-   "s": "木質柑苔調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAwMjcxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjMtMTQ3Y3UzdV85YTFlNTUwNTJlMjI2NWY2MmM2OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=cb2e3e4215c9257f",
-   "min": 2350,
-   "max": 2350
   }
  ]
 }
