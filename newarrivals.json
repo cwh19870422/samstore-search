@@ -1,7 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-27T23:35:40.514Z",
+ "updated": "2026-12-29T03:08:55.899Z",
  "items": [
+  {
+   "h": "juliart-覺亞-3in1-洗髮沐浴露-1l-附壓頭",
+   "id": 67095571,
+   "t": "JuliArt 覺亞 3in1 洗髮沐浴露 1L 附壓頭",
+   "s": "洗頭、洗臉、洗身體全方位",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY3MDk1NTcxLzE3NzcxMDQwMDNfZWIyMWFkNmNmODlmOWI2YmZiZWUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=743ff550fc56b62e",
+   "min": 750,
+   "max": 970
+  },
+  {
+   "h": "goldwell-歌薇-藍色珊瑚礁-150ml",
+   "id": 60641741,
+   "t": "GOLDWELL 歌薇 藍色珊瑚礁PRO 150ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNzQxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNzUtMXcxdDh4eV80OTQ2MTJhMWU1MWI1M2JkYjZmNi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=67f88c80d0e9d513",
+   "min": 469,
+   "max": 469
+  },
+  {
+   "h": "octard-歐達兒-兩用水粉餅-粉芯-不含粉盒-10g-兩色可選",
+   "id": 60646839,
+   "t": "OCTARD 歐達兒 乾濕兩用水粉餅 10g 整盒 #731 / #743",
+   "s": "乾濕兩用粉餅",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ2ODM5LzE3OTg0NDg0MThfZTZiNGI4YmQyOWIwOTdmMTMwMjQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7b7ded18a15175e7",
+   "min": 269,
+   "max": 269
+  },
   {
    "h": "mikimoto-御木本-精華護唇膏-21g",
    "id": 60642637,
@@ -79,7 +106,7 @@
    "id": 60643305,
    "t": "ARSOA 安露莎 淨白活膚蜜皂 環保精裝 無外盒 70g / 135g  日本製",
    "s": "洗臉肥皂",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzA1LzE3OTgyNjE4OThfY2E5YzAxM2YzNzRkODIzZGI4NTkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=643f440a99983be2",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzA1LzE3OTg0NDA0NThfMGZmNTIxMjYyMzgyZDAzYzdiMmYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=692d105046770f93",
    "min": 70,
    "max": 699
   },
@@ -406,33 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY5ODAwODQ2LzE3ODQ2MjkyNjdfZjhhYmI2MzY4NmU0ZjgxNjA2YjguanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=805babf795edf6b9",
    "min": 205,
    "max": 2099
-  },
-  {
-   "h": "茶樹控油護理洗髮精",
-   "id": 60876460,
-   "t": "THE BODY SHOP 茶樹控油護理洗髮精 400ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwODc2NDYwLzE3NjA3NzE4OTRfMjczODRhNjczMzdjYzVlYTQ1NmYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=d820c024d4eba295",
-   "min": 425,
-   "max": 425
-  },
-  {
-   "h": "renata-蕾娜塔-rock-彩染補色劑-矯色-250ml-1000ml-公司貨",
-   "id": 60659103,
-   "t": "RENATA 蕾娜塔 ROCK 彩染補色劑 250ml 公司貨 去黃 矯色",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU5MTAzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDktMTVpZHcwZV85OGYzYjM0YWJjYWRmNDM0OGE1OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a3c2996c5e5c1736",
-   "min": 409,
-   "max": 519
-  },
-  {
-   "h": "第一品牌-藥湯-漢方入浴劑-750g-五款可選",
-   "id": 60643511,
-   "t": "第一品牌 藥湯 漢方入浴劑 泡湯 泡澡 溫泉粉 750g",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzNTExLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgtMWs1bzlja180MjZmYjRhMjJlNWJiMGRmNDY1Yy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=9fda77e4b209827f",
-   "min": 399,
-   "max": 399
   }
  ]
 }
