@@ -1,7 +1,142 @@
 {
  "v": 1,
- "updated": "2026-12-29T03:08:55.899Z",
+ "updated": "2026-12-30T01:24:24.217Z",
  "items": [
+  {
+   "h": "arden-雅頓-綠茶薰衣草香水-100ml",
+   "id": 60659312,
+   "t": "ARDEN 雅頓 綠茶薰衣草香水 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU5MzEyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktMTltc2dkbl9mOGU2ZjI3ZWZmODAxNzc0MzkwZC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=bc296c67feb677c9",
+   "min": 469,
+   "max": 469
+  },
+  {
+   "h": "elizabeth-arden-伊麗莎白-雅頓-白茶花綻野玫瑰淡香水-50ml-100ml",
+   "id": 60654874,
+   "t": "ARDEN 雅頓 白茶花綻野玫瑰 女性淡香水 30ml / 50ml / 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU0ODc0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjUtMTlmOW9yal9iODNiOTU2NGZmOTgzNGE0Y2IwMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=f964baea4476cdee",
+   "min": 950,
+   "max": 950
+  },
+  {
+   "h": "milbon-哥德式-潤活修護乳-細軟髮-一般粗硬髮-公司貨-120g",
+   "id": 60663823,
+   "t": "公司貨 MILBON 哥德式 潤活修護乳 120g 免沖洗 抗熱",
+   "s": "免沖洗護髮乳",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzODIzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgtMTU1azViel9iZjNkZTc5MWQ3OTBkM2Y4MzFlMS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d171e755d830df45",
+   "min": 849,
+   "max": 849
+  },
+  {
+   "h": "sabon-極潤護手霜-75ml-有盒",
+   "id": 64974575,
+   "t": "SABON 極潤護手霜 75ml 盒裝",
+   "s": "乾裂脫皮、較防水",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY0OTc0NTc1LzE3NjkyMzkxMjlfOGQxMzdiZTAxYTgyNjMwMjNkYzcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=c4b4cc4cb21e0819",
+   "min": 639,
+   "max": 639
+  },
+  {
+   "h": "milbon-哥德式-冷燙-燙捲-柔光感造型燙",
+   "id": 64785234,
+   "t": "Milbon 哥德式 冷燙 燙捲 柔光感造型燙 燙髮液 冷燙液 T/C TG 1劑 2劑 燙髮水",
+   "s": "冷燙液、燙捲專用",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY0Nzg1MjM0LzE3NjgzNzU1OTZfYmEyYThhOTIxYjAzMGVlYTE3NjQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=aff998edce1003d7",
+   "min": 499,
+   "max": 550
+  },
+  {
+   "h": "milbon-哥德式-波動造型慕絲-4號-200g",
+   "id": 63155688,
+   "t": "Milbon 哥德式 波動造型慕絲 4號 200g",
+   "s": "捲髮慕斯",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYzMTU1Njg4LzE3NjU0MzU3NDBfNjBhZmUxOGM3ZWQ2NDIwZTgzYzMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f8ac734d1837c119",
+   "min": 575,
+   "max": 575
+  },
+  {
+   "h": "milbon-哥德式-黑凜-修護乳-免沖洗-漾澤-柔曜-喚彈-60g-1",
+   "id": 60701632,
+   "t": "Milbon 哥德式 黑凜 喚彈修護乳 60g 免沖洗護髮",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAxNjMyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTgtMWhoYzVjM18zMmVjODZjNjJlYWFmZTFhZDIyYS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=600bfca56b655554",
+   "min": 1099,
+   "max": 1099
+  },
+  {
+   "h": "milbon-哥德式-柔光感-pj4-造型慕斯系列-200g",
+   "id": 60683952,
+   "t": "MILBON 哥德式 柔光感造型慕絲 200g PJ4 PJ5 PJ7",
+   "s": "光澤感 造型慕斯",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgzOTUyLzE3NzQzMzI1MzhfMzc2NmE2M2MyYzBmODNmMmY0OTUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=29a6ee23f03e4f10",
+   "min": 325,
+   "max": 325
+  },
+  {
+   "h": "arimino-愛麗美娜-peace-魔術方塊-超塑髮蠟-80g-補充包",
+   "id": 60680037,
+   "t": "ARIMINO 愛麗美娜 PEACE 魔術方塊 超塑髮蠟 40g / 80g / 補充包",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjgwMDM3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjAtNGxrZHhpXzBhYzQwNTgzYjA2MTZjYzQ2MmQ4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=867d5e83736b7ca4",
+   "min": 470,
+   "max": 570
+  },
+  {
+   "h": "le-petit-olivier-法國-小橄欖樹-草本保濕超柔香皂-250g-六款可選",
+   "id": 60643312,
+   "t": "Le Petit Olivier 法國 小橄欖樹 草本保濕超柔香皂 手工皂 250g",
+   "s": "法國 橄欖皂",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzEyLzE3OTUwNzYzMThfZTViNTc5MzAyY2ViOTllMjZjNWUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=e8ed0e12cb457175",
+   "min": 190,
+   "max": 190
+  },
+  {
+   "h": "elizabeth-arden-伊麗莎白雅頓-白茶女性淡香水-100ml",
+   "id": 60642484,
+   "t": "ARDEN 雅頓 白茶 女性淡香水 30ml / 50ml / 100ml / TESTER",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNDg0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjAtMXZjOGl6el9kZmQxMGI2M2EyY2MxMGEzZTBjNS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=cb07248002b1e20a",
+   "min": 729,
+   "max": 830
+  },
+  {
+   "h": "nigelle-哥德式-生命輕果油-120ml-ls細軟髮-ms粗硬髮",
+   "id": 60641173,
+   "t": "MILBON 哥德式  生命果油系列 生命輕果油 120ml 髮油",
+   "s": "蓬髮保濕 免沖護髮",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMTczLzE3Njg4MDg2ODZfZTAxOTliNWYyOWZmMjZkMWIyYTUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=96b437125eced425",
+   "min": 629,
+   "max": 629
+  },
+  {
+   "h": "elizabeth-arden-伊麗莎白雅頓-八小時潤澤護唇膏-spf15-37g",
+   "id": 60642598,
+   "t": "ARDEN 雅頓 八小時潤澤護唇膏 SPF15  3.7g",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNTk4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjMtMWY4YWdjMV9iYmVlYWQzOGNhMGYxN2VlMzc5Ni5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=442e1228a8b03d82",
+   "min": 299,
+   "max": 339
+  },
+  {
+   "h": "calvin-klein-凱文克萊-ck-one-中性淡香水-15ml-100ml-200ml-tester",
+   "id": 60641836,
+   "t": "凱文克萊 CK ONE 中性淡香水",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODM2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgta3dtM2R4XzlhNzZlNGU5OTJhODE0NmQ4NjMyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=11d93fa932e63e2f",
+   "min": 275,
+   "max": 1050
+  },
+  {
+   "h": "furterer-萊法耶-複方五號精油-50m",
+   "id": 60641053,
+   "t": "FURTERER 萊法耶 複方五號精油 5號精油 3ml / 50ml",
+   "s": "洗髮前用 養護精油",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDUzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTQ5MDctMXFheTd3cV80MGM1MmI4ZGFiZTdlMWE2NDFmMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=4c4c8084013c87fb",
+   "min": 60,
+   "max": 1299
+  },
   {
    "h": "juliart-覺亞-3in1-洗髮沐浴露-1l-附壓頭",
    "id": 67095571,
@@ -298,141 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwNTcyLzE3NzIxOTA0MTRfZDQ3ZmNjMzMxMGNjNTFiYzI4NzUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=5e55412317894902",
    "min": 699,
    "max": 1119
-  },
-  {
-   "h": "molton-brown-英國皇室品牌-摩頓布朗沐浴精-300ml-多款可選",
-   "id": 60643597,
-   "t": "英國皇室品牌 MOLTON BROWN 摩頓布朗沐浴精 300ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzNTk3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjQteTI2dmI4X2FjZWNlYzcwZmZlOWUzYjkyYmQxLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=042f26eec36d10c1",
-   "min": 889,
-   "max": 889
-  },
-  {
-   "h": "oway-布荔蒂果仁油-100ml-公司貨",
-   "id": 60649702,
-   "t": "OWAY 布荔蒂果仁油 100ml [公司貨]",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ5NzAyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjAtMXAxYTBnc182Mjg2MmJlM2I3NDA2ZTJhOGM5OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7c8be03f5aa7fe08",
-   "min": 1050,
-   "max": 1050
-  },
-  {
-   "h": "oway-古布阿蘇護髮劑-150ml-公司貨",
-   "id": 60698571,
-   "t": "OWAY 古布阿蘇護髮劑 150ml [公司貨]",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk4NTcxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjItZGNiOTM0XzhhMTE0MzgwNDExMGEzZDg4NmI3LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=ca466f1741dec79b",
-   "min": 930,
-   "max": 930
-  },
-  {
-   "h": "oway-舒緩髮浴-950ml",
-   "id": 60649595,
-   "t": "OWAY 舒緩髮浴 950ml 附壓頭 [公司貨]",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ5NTk1LzE3NjU5NTcxMzJfZTMzYzQxMjMwMGRmYzEwNDZmNmIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=75b060d76a2c11a6",
-   "min": 2180,
-   "max": 2180
-  },
-  {
-   "h": "oway-馬魯拉果仁油-160ml-公司貨",
-   "id": 60649301,
-   "t": "OWAY 馬魯拉果仁油 160ml [公司貨]",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ5MzAxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtMTJjeXh4bl8zNmQwNmU0YWVmZDZlODU1OGM1My5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=42f0b52f2cba5040",
-   "min": 1690,
-   "max": 1690
-  },
-  {
-   "h": "hugo-boss-bottled-night-夜自信男性淡香水-30ml-100ml",
-   "id": 60642026,
-   "t": "HUGO BOSS Bottled Night 夜自信 (自信之夜) 男性淡香水 30ml / 100ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMDI2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjAtbmprMmhtX2U1ZDJkNWJiZDQyNTFiYzYyY2QzLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=0ca5ddb7ec8e12a5",
-   "min": 1520,
-   "max": 1520
-  },
-  {
-   "h": "maison-margiela-慵懶周末-淡香水",
-   "id": 60663893,
-   "t": "Maison Margiela 慵懶週末 淡香水 7ml / 30ml / 100ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzODkzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtdnFvMmxzXzE3ODQ2NjkyMDdmZjY3NzA4MDE4LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=4b46a80207cbe076",
-   "min": 2750,
-   "max": 2750
-  },
-  {
-   "h": "ysl-libre-自由不羈-女性淡香精",
-   "id": 60662232,
-   "t": "YSL LIBRE 自由不羈 女性淡香精 7.5ml / 30ml / 50ml / 90ml / 禮盒",
-   "s": "東方花香調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYyMjMyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTctMW55aWQ3bl83YzcwNDFmYTlkMzYwMGFkNmU5Yy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d3fee9dc3f30f343",
-   "min": 2890,
-   "max": 2890
-  },
-  {
-   "h": "diamond-2100-豬鬃-拉直梳-圓形離子梳-半圓夾梳-夾直梳-夾梳-尾端可扣合-直捲兩用-黑色-白色",
-   "id": 60644813,
-   "t": "DIAMOND 2100 豬鬃 拉直梳 圓形離子梳 半圓夾梳  夾直梳 夾梳 尾端可扣合  直捲兩用 黑色 / 米色",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ0ODEzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTUtMWd0N2ZtZl85ZWQ1MDk1NThkOTdhODVmYWI0Mi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=565f7b3fc21c6441",
-   "min": 290,
-   "max": 290
-  },
-  {
-   "h": "日本品牌-troman-純棉-素面四角褲-單入裝-男性-平口褲-男內褲-料感柔軟服貼-前面有開口",
-   "id": 60657186,
-   "t": "日本品牌 TROMAN 純棉 素面四角褲 單入裝 男性 平口褲 男內褲 （料感柔軟服貼） 前面有開口",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU3MTg2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktNWFqeDZxX2IwMDYzYTVkNzg1MDA1Mzc0NTE5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=e414d18af73e98e1",
-   "min": 179,
-   "max": 179
-  },
-  {
-   "h": "日本-froman-超舒適-純棉-四角褲-單入裝-男性-平口褲-男內褲-料感較挺-m",
-   "id": 60657166,
-   "t": "日本品牌 TROMAN  純棉 格紋四角褲  單入裝  男性 平口褲 男內褲 （料感較挺） 前面有開口",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU3MTY2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDctYjkwM3hsX2E1MTZmMDkyNTFlZjZiOTZmODI2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=6b0aeb8420bd7cf8",
-   "min": 149,
-   "max": 149
-  },
-  {
-   "h": "shiseido-資生堂-心機眉筆ex-筆芯-gy921",
-   "id": 74879510,
-   "t": "SHISEIDO 資生堂 心機眉筆EX (筆芯) GY921",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzc0ODc5NTEwLzE3OTc0MjAyMTBfYWNlNDZiYzAyMjFiYjk4YWYwZjYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7f1c27ee6123dca4",
-   "min": 219,
-   "max": 219
-  },
-  {
-   "h": "goldwell-歌薇-水感60秒髮膜-200ml-500ml",
-   "id": 60640909,
-   "t": "GOLDWELL 歌薇 水感60秒髮膜 200ml / 500ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTA5LzE3OTE5NzY1MzlfNDUyOWUxZTAwMDgwZGQ2ODFmYTcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=fe14f5b777b7773d",
-   "min": 545,
-   "max": 1150
-  },
-  {
-   "h": "arden-雅頓-黃金導航眼部膠囊-航空版-60顆",
-   "id": 60685084,
-   "t": "ARDEN 雅頓 黃金導航眼部膠囊 60顆 航空版 黃金膠",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjg1MDg0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjEtMTZwc21jN18xYzBhYjI2ODkyOTk4MWY2Mjg3Mi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d5008c71118288db",
-   "min": 980,
-   "max": 980
-  },
-  {
-   "h": "montblanc-萬寶龍-傳奇鋒芒-香精-parfum-45ml-100ml",
-   "id": 69800846,
-   "t": "MONTBLANC 萬寶龍 傳奇鋒芒 香精 PARFUM 4.5ml / 100ml",
-   "s": "木質花香調、琥珀調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY5ODAwODQ2LzE3ODQ2MjkyNjdfZjhhYmI2MzY4NmU0ZjgxNjA2YjguanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=805babf795edf6b9",
-   "min": 205,
-   "max": 2099
   }
  ]
 }
