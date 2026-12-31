@@ -1,195 +1,35 @@
 {
  "v": 1,
- "updated": "2026-12-30T03:03:42.181Z",
+ "updated": "2026-12-31T03:08:47.899Z",
  "items": [
   {
-   "h": "kerastase-卡詩-燦金絕色髮浴-1000ml-附壓頭-矯色洗",
-   "id": 60642814,
-   "t": "KERASTASE 卡詩 燦金絕色髮浴 250ml / 1000ml 去黃 矯色",
+   "h": "milbon-哥德式-repair-潤活洗髮精-200ml-500ml",
+   "id": 60669008,
+   "t": "MILBON 哥德式 REPAIR 潤活洗髮精 200ml / 500ml",
+   "s": "嚴重受損洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY5MDA4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTEtMWg0OWRkNV8zOTg0ODZlZjFmNTJkNDU0ZTM1ZS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=9e943e8e6a008fcb",
+   "min": 530,
+   "max": 1130,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "理膚寶水-多容安泡沫洗面乳-125ml-公司貨",
+   "id": 60642828,
+   "t": "理膚寶水 多容安泡沫洗面乳 125ml [公司貨]",
    "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyODE0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItMXA1MXNhOV9jNjFjNTUzOWQyN2U0MjA1ZDY2YS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=dc48a48baf61bab3",
-   "min": 2229,
-   "max": 2229,
-   "tag": "大家都在搜"
-  },
-  {
-   "h": "alepia-天然止汗礦石-60g-120g-無香精-法國進口",
-   "id": 60643083,
-   "t": "Alepia 天然體香礦石 體香膏 60g / 120g 無香精 法國進口",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMDgzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtaWt6Z2o3XzEyMjVkMGQ1MWZkYTgyNjAyMDEwLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=b578b712153eea48",
-   "min": 349,
-   "max": 349,
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyODI4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktMTJxZ3dlMF8xN2RhOGE4MWQ1YzNmZDYyNWE4Ny5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=93c1ab14e079aa4e",
+   "min": 608,
+   "max": 608,
    "tag": "本週熱銷"
   },
   {
-   "h": "ysl-lhomme-天之驕子男性淡香水-100ml",
-   "id": 60642185,
-   "t": "YSL 聖羅蘭 天之驕子 男性淡香水 60ml / 100ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMTg1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTAtbHo2NXpuXzhhNjc4Y2FkODg2OGRiNGJjMmUzLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=53060222643c8c94",
-   "min": 2079,
-   "max": 2750,
-   "tag": "大家都在搜"
-  },
-  {
-   "h": "shiseido-資生堂-潤紅蜂蜜香皂禮盒-3入-6入-日本製",
-   "id": 60643300,
-   "t": "台灣公司貨 SHISEIDO 資生堂 潤紅蜂蜜香皂 單顆 / 6入 日本製 禮盒 訂婚 送禮 文定 吃茶 奉茶",
-   "s": "台灣公司貨 版本",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzAwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtMThvcWZlZV8zYzdhMmRmMzk5MjY2OTBhNWQ2Ny5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d2a94387fa9f5afc",
-   "min": 125,
-   "max": 750,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "日本-蜂王乳-洗面皂-洗面乳-200ml",
-   "id": 60646114,
-   "t": "日本 蜂王乳 蜂乳石鹼洗面露 200ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ2MTE0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItbHV6dDA5X2NjMzg5ZDBiMTY4ZjRjMzlmZjJjLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=9ecaea902f43fa6b",
-   "min": 279,
-   "max": 279,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "shiseido-資生堂-羽絨蓬蓬霧-150ml-蓬蓬水",
-   "id": 60641277,
-   "t": "SHISEIDO 資生堂 羽絨蓬蓬霧 150ml 蓬蓬水",
-   "s": "打底蓬蓬水",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMjc3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMjc3NzAtMXNyN2gxc19jMzhmMDJkOWRhZTlkYTU5Njk0Yi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=79324de5d9beb030",
-   "min": 345,
-   "max": 345,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "depot-302-凝土髮霜-75ml-1-1-1",
-   "id": 60698466,
-   "t": "DEPOT 310 曲線髮乳 150ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk4NDY2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTYtbTI0Z3BwX2UwNDQ2ZWU2NGQ2YzQ4YmZiZDljLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=8235af8982da98b0",
-   "min": 559,
-   "max": 559,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "kerastase-卡詩-恆彩重生髮浴-250ml-500ml-1000ml",
-   "id": 60645423,
-   "t": "KERASTASE 卡詩 恆彩重生髮浴 250ml / 500ml / 1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ1NDIzLzE3NzI4NzQxMzlfMjI1NGFkOGEwMjhmYTVkNTZiZWUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=61f45df70e898e63",
-   "min": 1720,
-   "max": 2229,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "keune-肯葳-奢華熱導鍍膜凝露-95ml",
-   "id": 70531070,
-   "t": "KEUNE 肯葳 奢華熱導鍍膜凝露 95ml 抗熱 免沖洗",
-   "s": "免沖洗護髮凝露",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcwNTMxMDcwLzE3ODU1NzQ1NTRfZGJjNzY1NWFiY2IyODYxNzNiMDAuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=75a5edae8c00087a",
-   "min": 1199,
-   "max": 1199,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "rituals-karma",
-   "id": 60690804,
-   "t": "荷蘭 RITUALS KARMA 因緣系列 洗髮精 潤絲精 沐浴精 身體乳 300ml 飯店系列",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkwODA0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjEtMXFjNTJrYl8xMjNlYmJjOWU0NzU0ZWViZDZjNy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=257fb084a9d6d759",
-   "min": 450,
-   "max": 579,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "milbon-哥德式-絲柔-護髮系列-no4-居家護髮-瞬間護髮-9g4",
-   "id": 60663498,
-   "t": "MILBON 哥德式 SMOOTH 絲柔 護髮系列 四劑 No.4 居家護髮 瞬間護髮 9g*4",
-   "s": "柔順亮澤深層護髮",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzNDk4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTUtMXR0dWMwbV85N2Q1MmY1NjA0OTA0YTIzNDgyYy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=f5f04835c0e783fd",
-   "min": 165,
-   "max": 165,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "hermes-愛馬仕-大地-純香精-pure-parfum-5ml",
-   "id": 60697574,
-   "t": "HERMES 愛馬仕 大地 純香精 PURE PARFUM 5ml",
-   "s": "木質調、柑苔調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk3NTc0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTUtMTVpbXM2eV9iYjhiM2Y1ZTk2NWM5NWYzZWRiNi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=ae3b0288a8131b66",
-   "min": 405,
-   "max": 405,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "st-愛詩庭-雞仔牌-洗衣槽除霉殺菌清洗劑-550g-日本製",
-   "id": 60647710,
-   "t": "ST 愛詩庭 雞仔牌 洗衣槽除霉殺菌清洗劑 550g 日本製",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ3NzEwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktdW94YXdkXzJmMTJjZjkyMDNjYmJjMTcyOTM1LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=6587e7716cf6f8ec",
-   "min": 79,
-   "max": 79,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "嵐-天然體香膏-len-deodorant-stick-採用ifra認證香精精油",
-   "id": 62714017,
-   "t": "LEN 嵐 天然體香膏 75g  Deodorant Stick (採用IFRA認證香精精油)",
-   "s": "天然體香膏",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyNzE0MDE3LzE3NjQ3NDMxMTJfOTAzOGRmM2QzNTI0ZmY1OWI0YzAuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=e25ebcb8bbbcd461",
-   "min": 899,
-   "max": 899,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "keune-肯葳-淨白鏈鍵洗髮精-300ml-1000ml",
-   "id": 60641008,
-   "t": "公司貨 KEUNE 肯葳 淨白鏈鍵洗髮精 300ml / 1000ml 去黃 矯色",
-   "s": "矯色去黃 洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDA4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTYtNDQzeGFkX2ZjYzY1MmQ5NzljNGJiMTM1MDA5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=8a075a3cecf08bf2",
-   "min": 599,
-   "max": 1250,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "juliart-覺亞-3in1-洗髮沐浴露-1l-附壓頭",
-   "id": 67095571,
-   "t": "JuliArt 覺亞 3in1 洗髮沐浴露 1L 附壓頭",
-   "s": "洗頭、洗臉、洗身體全方位",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY3MDk1NTcxLzE3NzcxMDQwMDNfZWIyMWFkNmNmODlmOWI2YmZiZWUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=743ff550fc56b62e",
-   "min": 750,
-   "max": 970,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "goldwell-歌薇-光感洗髮精豐潤-1000ml",
-   "id": 60640911,
-   "t": "GOLDWELL 歌薇 光感洗髮精(豐潤)  1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTExLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTQ3MzItMWd1NjJzcV9kNDk0ZDJkOWNiMDhhYjRlZGM3MC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=f1c97f43df5e34b2",
-   "min": 899,
-   "max": 999,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "milbon-哥德式-新柔漾-洗髮精-500ml-1",
-   "id": 60664543,
-   "t": "Milbon 哥德式 新柔漾 護髮素 500ml / 1800ml 補充包",
-   "s": "染後柔順護髮素",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY0NTQzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItZnFqM21rXzFkYTI0Y2JkMmQ5ZTMwZTE2ZWRlLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=952733c38998e097",
-   "min": 1160,
-   "max": 2160,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "澳洲-appelles-柳樹皮沐浴精-沐浴乳-500ml-willow-bark",
-   "id": 60656472,
-   "t": "澳洲 APPELLES WILLOW BARK 柳樹皮沐浴精 500ml 可洗手和沐浴",
-   "s": "可洗手 溫和沐浴乳",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU2NDcyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktejJ4c3R1XzNlNWM5NDE3NjhjMTNmZWU5MGNiLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=231842cd76a21a61",
-   "min": 849,
-   "max": 849,
+   "h": "bathclin-巴斯克林-入浴劑-泡澡粉-溫泉粉-600g",
+   "id": 63858751,
+   "t": "日本製 BATHCLIN 巴斯克林 入浴劑 泡澡粉 溫泉粉 600g 七款味道可選",
+   "s": "溫泉入浴劑",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYzODU4NzUxLzE3NjY1NzQwODJfYjlkYzM2NGMzMjVhOTU2YTEzNDguanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=e7ba59dd95f50278",
+   "min": 249,
+   "max": 249,
    "tag": "本週熱銷"
   },
   {
@@ -203,123 +43,23 @@
    "tag": "大家都在搜"
   },
   {
-   "h": "furterer-萊法耶-三項森髮激活髮浴",
-   "id": 60641056,
-   "t": "FURTERER 萊法耶 三項森髮激活髮浴 500ml 洗髮精",
-   "s": "強化賦活髮根 洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDU2LzE3NjIyNDg1OTlfODY1ZmU2ZDQ2MjQzNjY5YmY3OTQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=674559bc26bc17cb",
-   "min": 779,
-   "max": 825,
+   "h": "oribe-不可一世-髮油-100ml",
+   "id": 60675638,
+   "t": "公司貨 ORIBE 不可一世 髮油 100ml 免沖洗護油 抗熱",
+   "s": "免沖洗護油",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc1NjM4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgtMTIzdDc5Ml9lY2JhMWQ3MjZkNTQ5NTM4ZTI4MC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=0dc5bf05377bb928",
+   "min": 1499,
+   "max": 1499,
    "tag": "本週熱銷"
   },
   {
-   "h": "goldwell-歌薇-輕感深層洗髮精-1000ml",
-   "id": 60640903,
-   "t": "GOLDWELL 歌薇 輕感深層洗髮精 1000ml",
+   "h": "alepia-天然止汗礦石-60g-120g-無香精-法國進口",
+   "id": 60643083,
+   "t": "Alepia 天然體香礦石 體香膏 60g / 120g 無香精 法國進口",
    "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTAzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTQ3NzIteGNwaDRmX2IwNDJkZjM5NmZkYzliYzU1MzQ5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=5093670314ce232f",
-   "min": 899,
-   "max": 899,
-   "tag": "大家都在搜"
-  },
-  {
-   "h": "vaseline-凡士林-潤膚乳液-身體乳液-600ml",
-   "id": 60691663,
-   "t": "Vaseline 凡士林 潤膚乳液 身體乳液 600ml",
-   "s": "身體乳液",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkxNjYzLzE3OTM5NTY1NjRfNjEzYjg0ZTcxMTNjZmM0NDdkZmQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=fa69b9725ce4483e",
-   "min": 199,
-   "max": 199,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "goldwell-歌薇-微整質柔菁萃-22ml-單入-整盒裝12入",
-   "id": 60673857,
-   "t": "GOLDWELL 歌薇 微整質柔菁萃 22ml 免沖洗護髮",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjczODU3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTMteWhtNGVuXzQxMzIzNGYyZGE2MjQwNjgxMWE0LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=fccb1390e929f635",
-   "min": 198,
-   "max": 2350,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "davines-達芬尼斯-純淨抗屑洗髮-1000ml-附壓頭",
-   "id": 60641421,
-   "t": "DAVINES 達芬尼斯 純淨抗屑洗髮露 250ml / 1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNDIxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjQtMXJ5YTc5M184OGZlZGFjMDY1Y2Q2MWVjN2VmNC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=dfeab7defcbd8f90",
-   "min": 520,
-   "max": 1428,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "ysl-libre-自由不羈-女性淡香精",
-   "id": 60662232,
-   "t": "YSL LIBRE 自由不羈 女性淡香精 7.5ml / 30ml / 50ml / 90ml / 禮盒",
-   "s": "東方花香調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYyMjMyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTctMW55aWQ3bl83YzcwNDFmYTlkMzYwMGFkNmU5Yy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d3fee9dc3f30f343",
-   "min": 2890,
-   "max": 2890,
-   "tag": "大家都在搜"
-  },
-  {
-   "h": "bathclin-巴斯克林-入浴劑-泡澡粉-溫泉粉-600g",
-   "id": 63858751,
-   "t": "日本製 BATHCLIN 巴斯克林 入浴劑 泡澡粉 溫泉粉 600g 七款味道可選",
-   "s": "溫泉入浴劑",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYzODU4NzUxLzE3NjY1NzQwODJfYjlkYzM2NGMzMjVhOTU2YTEzNDguanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=e7ba59dd95f50278",
-   "min": 249,
-   "max": 249,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "hermes-愛馬仕-大地男性淡香水-50ml-100ml",
-   "id": 60642023,
-   "t": "HERMES 愛馬仕 大地 男性淡香水 EDT",
-   "s": "木質清新調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMDIzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtMXpocGN2XzEzNzdlY2IxYTljNzBiMzlmODg2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=02f21b121ff2fc47",
-   "min": 359,
-   "max": 3630,
-   "tag": "大家都在搜"
-  },
-  {
-   "h": "milbon-哥德式-repair-潤活洗髮精-200ml-500ml",
-   "id": 60669008,
-   "t": "MILBON 哥德式 REPAIR 潤活洗髮精 200ml / 500ml",
-   "s": "嚴重受損洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY5MDA4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTEtMWg0OWRkNV8zOTg0ODZlZjFmNTJkNDU0ZTM1ZS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=9e943e8e6a008fcb",
-   "min": 530,
-   "max": 1130,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "nesti-dante-那是堤義大利手工皂-尊寵-60週年-70週年-貝比系列-250g-四款可選",
-   "id": 60643265,
-   "t": "NESTI DANTE 那是堤義大利手工皂 尊寵 60週年 70週年 貝比系列 奢華辣木籽 250g",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMjY1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItMTlibjlmNV9iNjFiMzM1MWRmY2I2NjgzM2Q3ZC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a7363f9f95229b5a",
-   "min": 179,
-   "max": 179,
-   "tag": "本週熱銷"
-  },
-  {
-   "h": "le-labo-樹果19-佛手柑22-玫瑰31-薰衣草31-百合41-香根草46-試管-針管-15ml",
-   "id": 60695883,
-   "t": "Le Labo 淡香精 試管 針管 0.75ml 樹果19 佛手柑22 玫瑰31 薰衣草31 百合41 香根草46",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1ODgzLzE3OTY1NDg2MzBfMGZiZGU3ZmNhMmM4NDVkNGI0ZWMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=3ce7c355cb45d055",
-   "min": 179,
-   "max": 179,
-   "tag": "大家都在搜"
-  },
-  {
-   "h": "歌薇-kerasilk-絲馭洸-質順柔緻髮護-200ml-750ml",
-   "id": 60676428,
-   "t": "GOLDWELL 歌薇 KERASILK 絲馭洸 質順柔緻髮護 200ml / 750ml 瞬間護髮",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc2NDI4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTUtOW43dzQ4XzAxOGUxNmEzMzkwZTJiZjcxMmMzLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=c432c6d74db922fe",
-   "min": 1299,
-   "max": 1299,
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMDgzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTQtaWt6Z2o3XzEyMjVkMGQ1MWZkYTgyNjAyMDEwLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=b578b712153eea48",
+   "min": 349,
+   "max": 349,
    "tag": "本週熱銷"
   },
   {
@@ -333,6 +73,146 @@
    "tag": "本週熱銷"
   },
   {
+   "h": "davines-達芬尼斯-純淨抗屑洗髮-1000ml-附壓頭",
+   "id": 60641421,
+   "t": "DAVINES 達芬尼斯 純淨抗屑洗髮露 250ml / 1000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNDIxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjQtMXJ5YTc5M184OGZlZGFjMDY1Y2Q2MWVjN2VmNC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=dfeab7defcbd8f90",
+   "min": 520,
+   "max": 1428,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "shiseido-資生堂-芯之麗-輕縈柔波洗髮露-500ml-捲髮用-20251016102412",
+   "id": 60733289,
+   "t": "SHISEIDO 資生堂 芯之麗 輕縈柔波洗髮露 (捲髮) 450ml / 500ml / 1000ml / 1800ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzMzMjg5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtMTAwNy1mN25teDNfMjE5N2ZiNWEyNmI0MmQ4YjBkODAuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=bd1acfa9a546be61",
+   "min": 750,
+   "max": 1719,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "hermes-愛馬仕-大地-純香精-pure-parfum-5ml",
+   "id": 60697574,
+   "t": "HERMES 愛馬仕 大地 純香精 PURE PARFUM 5ml",
+   "s": "木質調、柑苔調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk3NTc0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTUtMTVpbXM2eV9iYjhiM2Y1ZTk2NWM5NWYzZWRiNi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=ae3b0288a8131b66",
+   "min": 405,
+   "max": 405,
+   "tag": "大家都在搜"
+  },
+  {
+   "h": "le-labo-樹果19-佛手柑22-玫瑰31-薰衣草31-百合41-香根草46-試管-針管-15ml",
+   "id": 60695883,
+   "t": "Le Labo 淡香精 試管 針管 0.75ml 樹果19 佛手柑22 玫瑰31 薰衣草31 百合41 香根草46",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1ODgzLzE3OTY1NDg2MzBfMGZiZGU3ZmNhMmM4NDVkNGI0ZWMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=3ce7c355cb45d055",
+   "min": 179,
+   "max": 179,
+   "tag": "大家都在搜"
+  },
+  {
+   "h": "日本-蜂王乳-洗面皂-洗面乳-200ml",
+   "id": 60646114,
+   "t": "日本 蜂王乳 蜂乳石鹼洗面露 200ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ2MTE0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItbHV6dDA5X2NjMzg5ZDBiMTY4ZjRjMzlmZjJjLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=9ecaea902f43fa6b",
+   "min": 279,
+   "max": 279,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "goldwell-歌薇-輕感深層洗髮精-1000ml",
+   "id": 60640903,
+   "t": "GOLDWELL 歌薇 輕感深層洗髮精 1000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTAzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTQ3NzIteGNwaDRmX2IwNDJkZjM5NmZkYzliYzU1MzQ5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=5093670314ce232f",
+   "min": 899,
+   "max": 899,
+   "tag": "大家都在搜"
+  },
+  {
+   "h": "milbon-哥德式-柔順抗躁果乳-120ml",
+   "id": 72383840,
+   "t": "MILBON 哥德式 生命果油系列 柔順抗躁果乳 柔順抗躁果乳+ 120ml 免沖洗護髮",
+   "s": "抗毛躁免沖護髮乳",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcyMzgzODQwLzE3OTczMzI1MDdfNjhjOTYxMWZiZTYzZTRhYmI3N2YuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=b33d84451ede6b30",
+   "min": 635,
+   "max": 635,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "rituals-karma",
+   "id": 60690804,
+   "t": "荷蘭 RITUALS KARMA 因緣系列 洗髮精 潤絲精 沐浴精 身體乳 300ml 飯店系列",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkwODA0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjEtMXFjNTJrYl8xMjNlYmJjOWU0NzU0ZWViZDZjNy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=257fb084a9d6d759",
+   "min": 450,
+   "max": 579,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "kerastase-卡詩-恆彩重生髮浴-250ml-500ml-1000ml",
+   "id": 60645423,
+   "t": "KERASTASE 卡詩 恆彩重生髮浴 250ml / 500ml / 1000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ1NDIzLzE3NzI4NzQxMzlfMjI1NGFkOGEwMjhmYTVkNTZiZWUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=61f45df70e898e63",
+   "min": 1720,
+   "max": 2229,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "milbon-哥德式-新柔漾-洗髮精-500ml-1",
+   "id": 60664543,
+   "t": "Milbon 哥德式 新柔漾 護髮素 500ml / 1800ml 補充包",
+   "s": "染後柔順護髮素",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY0NTQzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItZnFqM21rXzFkYTI0Y2JkMmQ5ZTMwZTE2ZWRlLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=952733c38998e097",
+   "min": 1160,
+   "max": 2160,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "shiseido-資生堂-潤紅蜂蜜香皂禮盒-3入-6入-日本製",
+   "id": 60643300,
+   "t": "台灣公司貨 SHISEIDO 資生堂 潤紅蜂蜜香皂 單顆 / 6入 日本製 禮盒 訂婚 送禮 文定 吃茶 奉茶",
+   "s": "台灣公司貨 版本",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzAwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtMThvcWZlZV8zYzdhMmRmMzk5MjY2OTBhNWQ2Ny5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=d2a94387fa9f5afc",
+   "min": 125,
+   "max": 750,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "issey-miyake-三宅一生-一生之鹽-淡香水-edt-50ml-100ml-tester",
+   "id": 60693772,
+   "t": "ISSEY MIYAKE 三宅一生 一生之鹽 淡香水 EDT 50ml / 100ml / TESTER",
+   "s": "海洋木質調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkzNzcyLzE3NjQyMzY2MDRfZWY5ZGI1MTgxZWYzZjM4MjY3MDQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=2d259b1cd7456c46",
+   "min": 1385,
+   "max": 1899,
+   "tag": "大家都在搜"
+  },
+  {
+   "h": "goldwell-歌薇-微整質柔菁萃-22ml-單入-整盒裝12入",
+   "id": 60673857,
+   "t": "GOLDWELL 歌薇 微整質柔菁萃 22ml 免沖洗護髮",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjczODU3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTMteWhtNGVuXzQxMzIzNGYyZGE2MjQwNjgxMWE0LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=fccb1390e929f635",
+   "min": 198,
+   "max": 2350,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "furterer-萊法耶-三項森髮調理液-三相肌因賦活精華-55ml-8瓶-盒",
+   "id": 60641073,
+   "t": "FURTERER 萊法耶 三項森髮調理液 / 三相肌因賦活精華 5.5ml *8瓶 (盒)",
+   "s": "遺傳性落髮適用",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDczLzE3ODYxMDEwNTdfOTFmY2RmZmFkNzVjMjI2MjRhOWQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=9abc413e603dcc86",
+   "min": 2199,
+   "max": 2199,
+   "tag": "本週熱銷"
+  },
+  {
    "h": "medimix-美黛詩-印度綠寶石皇室藥草浴-美肌皂-肥皂-香皂-125g-三款可選",
    "id": 60643259,
    "t": "MEDIMIX 美黛詩 印度綠寶石皇室藥草浴 美肌皂 肥皂 香皂 125g",
@@ -340,6 +220,16 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMjU5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjMtMTA0bmNxcl9iZTBiZDdlZTBjZmI2OGQ5MjUxZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=f77cd0b691ec5e5d",
    "min": 28,
    "max": 28,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "goldwell-歌薇-水感洗髮精-1000ml",
+   "id": 60640912,
+   "t": "GOLDWELL 歌薇 水感洗髮精 1000ml 公司貨",
+   "s": "清爽保濕洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTEyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTEtMXM5N2M4b184YzI2NWYxZGJhOWUxMmJmNmQzMi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=85f77197bb863aad",
+   "min": 920,
+   "max": 920,
    "tag": "本週熱銷"
   },
   {
@@ -353,24 +243,84 @@
    "tag": "本週熱銷"
   },
   {
-   "h": "milbon-哥德式-柔順抗躁果乳-120ml",
-   "id": 72383840,
-   "t": "MILBON 哥德式 生命果油系列 柔順抗躁果乳 柔順抗躁果乳+ 120ml 免沖洗護髮",
-   "s": "抗毛躁免沖護髮乳",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcyMzgzODQwLzE3OTczMzI1MDdfNjhjOTYxMWZiZTYzZTRhYmI3N2YuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=b33d84451ede6b30",
-   "min": 635,
-   "max": 635,
+   "h": "澳洲-appelles-柳樹皮沐浴精-沐浴乳-500ml-willow-bark",
+   "id": 60656472,
+   "t": "澳洲 APPELLES WILLOW BARK 柳樹皮沐浴精 500ml 可洗手和沐浴",
+   "s": "可洗手 溫和沐浴乳",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU2NDcyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktejJ4c3R1XzNlNWM5NDE3NjhjMTNmZWU5MGNiLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=231842cd76a21a61",
+   "min": 849,
+   "max": 849,
    "tag": "本週熱銷"
   },
   {
-   "h": "kerastase-卡詩-粉漾芯生髮浴-250ml-500ml-1000ml",
-   "id": 60658694,
-   "t": "KERASTASE 卡詩 粉漾芯生髮浴 250ml / 500ml / 1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU4Njk0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNzAtMXA2eHZ3cV8xYjc0NGM2ODA0MzI2NmJkOWM4Yy5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=5738f8c5a1dddddf",
-   "min": 180,
-   "max": 1720,
+   "h": "issey-miyake-三宅一生-一生之鹽-淡香精-edp-50ml-100ml",
+   "id": 62818351,
+   "t": "ISSEY MIYAKE 三宅一生 一生之鹽 淡香精 EDP 50ml / 100ml / TESTER",
+   "s": "海洋木質調、東方調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyODE4MzUxLzE3NjQ4MzEzMTZfMDNlODE4MTZlZDdhZDkxNWFlZWQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4d12afcffa681c45",
+   "min": 1610,
+   "max": 2060,
    "tag": "大家都在搜"
+  },
+  {
+   "h": "nesti-dante-那是堤義大利手工皂-尊寵-60週年-70週年-貝比系列-250g-四款可選",
+   "id": 60643265,
+   "t": "NESTI DANTE 那是堤義大利手工皂 尊寵 60週年 70週年 貝比系列 奢華辣木籽 250g",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMjY1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTItMTlibjlmNV9iNjFiMzM1MWRmY2I2NjgzM2Q3ZC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a7363f9f95229b5a",
+   "min": 179,
+   "max": 179,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "hermes-愛馬仕-大地男性淡香水-50ml-100ml",
+   "id": 60642023,
+   "t": "HERMES 愛馬仕 大地 男性淡香水 EDT",
+   "s": "木質清新調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMDIzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtMXpocGN2XzEzNzdlY2IxYTljNzBiMzlmODg2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=02f21b121ff2fc47",
+   "min": 359,
+   "max": 3630,
+   "tag": "大家都在搜"
+  },
+  {
+   "h": "goldwell-歌薇-光感洗髮精豐潤-1000ml",
+   "id": 60640911,
+   "t": "GOLDWELL 歌薇 光感洗髮精(豐潤)  1000ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTExLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTQ3MzItMWd1NjJzcV9kNDk0ZDJkOWNiMDhhYjRlZGM3MC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=f1c97f43df5e34b2",
+   "min": 899,
+   "max": 999,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "vaseline-凡士林-潤膚乳液-身體乳液-600ml",
+   "id": 60691663,
+   "t": "Vaseline 凡士林 潤膚乳液 身體乳液 600ml",
+   "s": "身體乳液",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkxNjYzLzE3OTM5NTY1NjRfNjEzYjg0ZTcxMTNjZmM0NDdkZmQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=fa69b9725ce4483e",
+   "min": 199,
+   "max": 199,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "嵐-天然體香膏-len-deodorant-stick-採用ifra認證香精精油",
+   "id": 62714017,
+   "t": "LEN 嵐 天然體香膏 75g  Deodorant Stick (採用IFRA認證香精精油)",
+   "s": "天然體香膏",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyNzE0MDE3LzE3NjQ3NDMxMTJfOTAzOGRmM2QzNTI0ZmY1OWI0YzAuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=e25ebcb8bbbcd461",
+   "min": 899,
+   "max": 899,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "義大利百年老牌-proraso-刮鬍泡-300ml-400ml-多款可選",
+   "id": 60658961,
+   "t": "義大利百年老牌 PRORASO 刮鬍泡 300ml / 400ml 多款可選",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU4OTYxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtOTUtem84a3kwXzc3NTgxNmVkNDczMDRjYjM1ZjA2LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=53eac87e214dede0",
+   "min": 279,
+   "max": 279,
+   "tag": "本週熱銷"
   },
   {
    "h": "juliart-覺亞-柔敏健髮胺基酸洗髮精",
@@ -379,7 +329,57 @@
    "s": "敏感頭皮",
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ5MTM1LzE3NjYxMjAwMjlfMTg1YmZkZjhkNjVlNDJkYzU1MDMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=41feaf75c6d273aa",
    "min": 649,
-   "max": 2499,
+   "max": 649,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "hermes-愛馬仕-屋頂花園-淡香水-edt-15ml-30ml",
+   "id": 60696806,
+   "t": "HERMES 愛馬仕 屋頂花園 淡香水 EDT",
+   "s": "草香清新調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk2ODA2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTEtMXB0YTVxZ19jZTUwYTc4NTFmZmJlZjQ5ZTZmOS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=ac108bb263508f52",
+   "min": 2599,
+   "max": 2599,
+   "tag": "大家都在搜"
+  },
+  {
+   "h": "utena-佑天蘭-磨砂潔顏乳-洗面乳-135g-竹炭",
+   "id": 60646402,
+   "t": "UTENA 佑天蘭 蘆薈 竹炭 綠茶 磨砂潔顏乳 洗面乳 135g",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ2NDAyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtNWRpY2YxXzQ0NzJjNzU3NDljYTNiZTQ0ZTMxLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=2374a00fb3721137",
+   "min": 149,
+   "max": 149,
+   "tag": "大家都在搜"
+  },
+  {
+   "h": "st-愛詩庭-雞仔牌-洗衣槽除霉殺菌清洗劑-550g-日本製",
+   "id": 60647710,
+   "t": "ST 愛詩庭 雞仔牌 洗衣槽除霉殺菌清洗劑 550g 日本製",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ3NzEwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktdW94YXdkXzJmMTJjZjkyMDNjYmJjMTcyOTM1LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=6587e7716cf6f8ec",
+   "min": 79,
+   "max": 79,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "shiseido-資生堂-百優-精純乳霜-銀雕-50ml-75ml",
+   "id": 60642456,
+   "t": "公司貨 SHISEIDO 資生堂 百優 精純乳霜 銀雕 7ml / 18ml  / 75ml 乳霜王",
+   "s": "保濕修護乳霜",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNDU2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktNGZkeTFfNjkyOTE2MTdiZGFkYjMxODhjY2QuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7b7c62995e136337",
+   "min": 339,
+   "max": 1899,
+   "tag": "本週熱銷"
+  },
+  {
+   "h": "juliart-覺亞-3in1-洗髮沐浴露-1l-附壓頭",
+   "id": 67095571,
+   "t": "JuliArt 覺亞 3in1 洗髮沐浴露 1L 附壓頭",
+   "s": "洗頭、洗臉、洗身體全方位",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY3MDk1NTcxLzE3NzcxMDQwMDNfZWIyMWFkNmNmODlmOWI2YmZiZWUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=743ff550fc56b62e",
+   "min": 750,
+   "max": 970,
    "tag": "本週熱銷"
   },
   {
