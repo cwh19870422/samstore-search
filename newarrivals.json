@@ -1,7 +1,313 @@
 {
  "v": 1,
- "updated": "2026-12-30T01:24:24.217Z",
+ "updated": "2027-01-01T01:23:49.599Z",
  "items": [
+  {
+   "h": "yanagiya-柳屋-髮根營養液-柑橘加強版-240ml-日本平輸",
+   "id": 60666797,
+   "t": "Yanagiya 柳屋 髮根營養液 柑橘加強版 240ml 日本平輸",
+   "s": "日本境內版 ★★★",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY2Nzk3LzE3OTg3MDYxODVfMTc4M2EzMTFiYjQwZjZlNzQ0N2MuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=57217a2f07c0bb3e",
+   "min": 275,
+   "max": 275
+  },
+  {
+   "h": "柳屋-髮根精華液-無香料版-240ml-日本平輸",
+   "id": 60641037,
+   "t": "柳屋 髮根精華液 無香料版 240ml  日本平輸",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDM3LzE3OTg3MDY0ODVfN2RkM2JhNjgyMjhhNThhMjFhMzMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=8cb95564c68dce7a",
+   "min": 285,
+   "max": 285
+  },
+  {
+   "h": "柳屋-髮根營養液-養髮液-240ml-360ml-日本平輸",
+   "id": 60641031,
+   "t": "柳屋 髮根營養液 養髮液 240ml / 360ml 日本平輸",
+   "s": "日本境內版 ★★",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDMxLzE3OTg3MDU3OTJfNzQ5NGU4N2JjZWE5NmE4MWU4MDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=9592b00eaf985b35",
+   "min": 258,
+   "max": 319
+  },
+  {
+   "h": "chloe-北國雪松-中性淡香精-edp",
+   "id": 60695468,
+   "t": "Chloe 北國雪松 中性淡香精 EDP 1.2ml / 50ml / 150ml / TESTER",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1NDY4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjItMWY0bG41aV9mZmM1MGY5YTc0OTdkYzU0YTFmNC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=2c270e1b253693a6",
+   "min": 3365,
+   "max": 3365
+  },
+  {
+   "h": "milbon-哥德式-黑凜-護髮素-500g-漾澤-柔曜-喚彈-1-1-1",
+   "id": 60674307,
+   "t": "Milbon 哥德式 黑凜 喚彈洗髮精 500ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc0MzA3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDktdTN6cjZ6Xzc4N2UyZDdjNDZmNTA4MDI4Y2ViLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=5b1772bd02a1a89d",
+   "min": 1499,
+   "max": 1499
+  },
+  {
+   "h": "renata-蕾娜塔-rock-彩染補色劑-矯色-250ml-1000ml-公司貨",
+   "id": 60659103,
+   "t": "RENATA 蕾娜塔 ROCK 彩染補色劑 250ml 公司貨 去黃 矯色",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU5MTAzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNDktMTVpZHcwZV85OGYzYjM0YWJjYWRmNDM0OGE1OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a3c2996c5e5c1736",
+   "min": 409,
+   "max": 519
+  },
+  {
+   "h": "keune-肯葳-蓋世活絡精粹-髮根營養素-75ml",
+   "id": 72476389,
+   "t": "KEUNE 肯葳 蓋世活絡精粹 75ml 髮根營養素",
+   "s": "髮根營養素",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcyNDc2Mzg5LzE3OTAxNDA0ODBfYjNmYmYwYjBhZTdiYjc4ZjcyNzEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4fdf7a2f55ae7141",
+   "min": 990,
+   "max": 990
+  },
+  {
+   "h": "le-labo-樹果19-佛手柑22-玫瑰31-薰衣草31-百合41-香根草46-試管-針管-15ml",
+   "id": 60695883,
+   "t": "Le Labo 淡香精 試管 針管 0.75ml 樹果19 佛手柑22 玫瑰31 薰衣草31 百合41 香根草46",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk1ODgzLzE3OTY1NDg2MzBfMGZiZGU3ZmNhMmM4NDVkNGI0ZWMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=3ce7c355cb45d055",
+   "min": 179,
+   "max": 179
+  },
+  {
+   "h": "歐舒丹-護手霜-30ml",
+   "id": 60691909,
+   "t": "LOCCITANE 歐舒丹 護手霜 30ml (新白色軟管)",
+   "s": "隨身香氛護手霜",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkxOTA5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTktZTEwazgxXzliYWRlNDQ1NmVhNzFiZGZkYjU3LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=8d8200b8e4ce93fa",
+   "min": 219,
+   "max": 269
+  },
+  {
+   "h": "loccitane-歐舒丹-白薰衣草身體乳-250ml",
+   "id": 60690774,
+   "t": "LOCCITANE 歐舒丹 白薰衣草身體乳 250ml",
+   "s": "輕盈保濕身體乳",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjkwNzc0LzE3OTg3MTMxNDlfMDllOGFkZWJlMDc5ZmE1YjAzZGUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=d02b935ff8775328",
+   "min": 819,
+   "max": 819
+  },
+  {
+   "h": "issey-miyake-三宅一生-一生之水-香根草-男性淡香水-100ml-tester",
+   "id": 60685589,
+   "t": "ISSEY MIYAKE 三宅一生 一生之水 香根草 男性淡香水 50ml / 100ml / TESTER",
+   "s": "木質調、辛辣調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjg1NTg5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTUtMTl3M2Jnbl9kMTA0MGI3Y2IzZmRlNGMxNGM2OC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=8ba84c42847fb3c9",
+   "min": 1212,
+   "max": 1619
+  },
+  {
+   "h": "fiole-露西亞-增色洗髮露-洗髮精-250ml-矯色-去黃-補色-日本製-公司貨",
+   "id": 60664421,
+   "t": "公司貨 FIOLE 露西亞 增色洗髮露 洗髮精 250ml 矯色 去黃 補色 日本製",
+   "s": "日系 增色洗髮精",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjY0NDIxLzE3NzQ2NzkzNzFfMmIyMmMyN2MyZTQ2ZDJhZDFkODIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=87a6c373526506e8",
+   "min": 420,
+   "max": 420
+  },
+  {
+   "h": "shiseido-資生堂-芯之麗-活耀未來護髮乳-500g-1000g-針對頭髮",
+   "id": 60659685,
+   "t": "SHISEIDO 資生堂 芯之麗 活耀未來護髮乳 450g / 500g / 1000g  護髮用",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU5Njg1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjAtd2pyOHg4XzViMjk4NjZkOGE1NzQ1OTYyODVlLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=d79bc5de21e2be2e",
+   "min": 1019,
+   "max": 2090
+  },
+  {
+   "h": "shiseido-資生堂-芯之麗-極光綻色洗髮露-500ml-1000ml",
+   "id": 60655810,
+   "t": "SHISEIDO 資生堂 芯之麗 極光綻色洗髮露 450ml / 500ml / 1000ml / 1800ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU1ODEwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjItNmliM3NnX2FlMjBhNTc0YTQ0NTdlNjQyZjdkLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=5ca5a235e5b91a17",
+   "min": 750,
+   "max": 1719
+  },
+  {
+   "h": "防滑-無痕夾-髮夾-第六代-單支-長度約115cm-黑底綠邊",
+   "id": 60642928,
+   "t": "美髮用品 防滑 無痕夾 髮夾 單支 長度約11.5cm 造型師 新秘最愛",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyOTI4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTctMWRoY3ptZ184OTc0MjlhZmUyOTRkYjFjOTU0OS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=ec9d387b987202f3",
+   "min": 20,
+   "max": 20
+  },
+  {
+   "h": "hermes-愛馬仕-尼羅河花園中性淡香水-100ml",
+   "id": 60642431,
+   "t": "HERMES 愛馬仕 尼羅河花園 中性淡香水 7.5ml / 15ml / 30ml / 50ml / 100ml / TESTER有蓋",
+   "s": "花果清新調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNDMxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTUtdGtvempkX2QyNjExMWNkZTdlYWI5ZWI0NTUwLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=1ed28c492c2db99c",
+   "min": 455,
+   "max": 2660
+  },
+  {
+   "h": "hermes-愛馬仕-twilly-eau-poivree-絲巾女性淡香精",
+   "id": 60642393,
+   "t": "HERMES 愛馬仕 絲巾 女性淡香精 7.5ml / 30ml / 50ml / 85ml / 85ml TESTER",
+   "s": "木質花香調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMzkzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjAtdHBydTB0Xzc1OTg5N2E1MzlkYmZkNDM5YWM5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=123cb4d607629293",
+   "min": 449,
+   "max": 2650
+  },
+  {
+   "h": "tommy-hilfiger-tommy-girl-女性淡香水-50ml",
+   "id": 60642303,
+   "t": "TOMMY HILFIGER tommy girl 女性淡香水 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMzAzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTYtMnJhZDU0X2IyZjI5MDVlMGM5ZmFmMzNiMzViLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=e382be0772d2f087",
+   "min": 1070,
+   "max": 1070
+  },
+  {
+   "h": "elizabeth-arden-伊麗莎白雅頓-真愛女性香水-100ml",
+   "id": 60642187,
+   "t": "ARDEN 雅頓 真愛女性香水 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMTg3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTEtMWtzcXU2N19mNjEwNTg2M2U0ZDQ5YTM4NDc0NC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=42947a089c779148",
+   "min": 459,
+   "max": 459
+  },
+  {
+   "h": "mercedes-benz-賓士-帝耀非凡-尊爵非凡-男性淡香水",
+   "id": 60642063,
+   "t": "Mercedes Benz 賓士 帝耀非凡 尊爵非凡 男性淡香水 7ml / 50ml / 100ml / TESTER有蓋",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMDYzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTEtaHJmbG51X2ZkMWJhYzdlMzA4ZmE1NmUwMDlkLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=c2f2079d2a22f681",
+   "min": 240,
+   "max": 1299
+  },
+  {
+   "h": "mercedes-benz-賓士-star-of-the-king-男性淡香水-50ml-100ml",
+   "id": 60642060,
+   "t": "Mercedes Benz 賓士 王者之峰 男性淡香水 EDT 50ml / 100ml / TESTER",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMDYwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjgtNHUyZmQ0XzhhMDc3ZjVlYTZiOTRmYmQzZGFlLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=f061c1ccf4ecbfcc",
+   "min": 1290,
+   "max": 1290
+  },
+  {
+   "h": "kose-高絲-卸妝油-卸妝蜜-230ml-四款可選",
+   "id": 60641978,
+   "t": "KOSE 高絲 深層潔顏卸粧油 乾濕兩用極淨卸粧油 240ml 卸妝油",
+   "s": "深層快卸卸妝油",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxOTc4LzE3OTg2OTQ0MDBfODQ1ZTM5ZDhhOTBkNTNlNDZjMzEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=962f03aff86c5c49",
+   "min": 235,
+   "max": 259
+  },
+  {
+   "h": "versace-凡賽斯-狄倫粉萌-女性淡香精-5ml-30ml-50ml",
+   "id": 72741386,
+   "t": "VERSACE 凡賽斯 狄倫粉萌 女性淡香精 5ml / 30ml / 50ml",
+   "s": "花果甜美調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcyNzQxMzg2LzE3OTEzNTY3MzFfNjBlN2NkZWIyYWIwNjIxNzk3ZDAuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=14f0aaa57d9e02de",
+   "min": 270,
+   "max": 1960
+  },
+  {
+   "h": "versace-凡賽斯-雲淡風輕-男性淡香精-edp-5ml-100ml",
+   "id": 64842734,
+   "t": "VERSACE 凡賽斯 雲淡風輕 男性淡香精 EDP 5ml / 100ml",
+   "s": "清新木質調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY0ODQyNzM0LzE3Njg1NjE5NzFfMmU1MTQ3YTJlNGY4MjBhNjBlMWIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=03dadaa91f6c38f9",
+   "min": 270,
+   "max": 2190
+  },
+  {
+   "h": "versace-凡賽斯-狄倫紫-女性淡香精-5ml",
+   "id": 62117360,
+   "t": "VERSACE 凡賽斯 狄倫紫 女性淡香精 5ml (小香/沾式)",
+   "s": "果香花香調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyMTE3MzYwLzE3NjM1MzU5NDNfNGY1ZTY4NzIxYTY1YmRmZmQ3MzYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f067b0ab6022f3e8",
+   "min": 270,
+   "max": 270
+  },
+  {
+   "h": "milbon-哥德式-黑凜-活漾碳酸前導精華-150g",
+   "id": 62045753,
+   "t": "Milbon 哥德式 黑凜 活漾碳酸前導精華 150g",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYyMDQ1NzUzLzE3NjMyODg3MTRfOWI0Y2JiZWNkNzkzZDRjYjc0NDYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=2727c9c814faf9d3",
+   "min": 970,
+   "max": 970
+  },
+  {
+   "h": "versace-凡賽斯-艾諾斯-愛神力量-男性淡香精-edp-5ml",
+   "id": 60699017,
+   "t": "VERSACE 凡賽斯 艾諾斯 愛神力量 男性淡香精 EDP 5ml / 50ml / 100ml",
+   "s": "柑橘果香調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk5MDE3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTgtZDd6YTN4X2JlM2Y5NDgwODZkNTk1ODk0M2VlLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=acec4a2183cb23c8",
+   "min": 2180,
+   "max": 2180
+  },
+  {
+   "h": "moschino-莫斯奇諾-珍珠熊-女性淡香精-30ml-100ml",
+   "id": 60685415,
+   "t": "MOSCHINO 莫斯奇諾 珍珠熊 女性淡香精 5ml / 30ml / 100ml",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjg1NDE1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTYtMXE5a3Zmb19iMzAwZTYxYzlkODNmMDlhMmY3OC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=c49ae61dab6087e2",
+   "min": 928,
+   "max": 1950
+  },
+  {
+   "h": "versace-凡賽斯-香愛黃鑽女性淡香水-50ml-90ml",
+   "id": 60642391,
+   "t": "VERSACE 凡賽斯 香愛黃鑽 女性淡香水 5ml / 50ml / 90ml / TESTER",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMzkxLzE3ODcwNTAwOTdfYWFmODhjOWYwNTM1YmYxMDBiMGUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=aa93fa02f0833272",
+   "min": 1530,
+   "max": 2180
+  },
+  {
+   "h": "hugo-boss-自信男性淡香水-100ml",
+   "id": 60642092,
+   "t": "HUGO BOSS 自信 男性淡香水 50ml / 100ml / TESTER",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMDkyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtdDFhMGpxXzU5OTFmZTZkMTYyOTExMWFlM2ZlLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=47d7520abeff98f1",
+   "min": 1560,
+   "max": 1560
+  },
+  {
+   "h": "versace-凡賽斯-雲淡風輕男性淡香水-100ml-tester",
+   "id": 60642017,
+   "t": "VERSACE 凡賽斯 雲淡風輕男性淡香水 5ml / 30ml / 100ml / TESTER",
+   "s": "清新花果調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMDE3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjctcDJhNmU5X2I3MDA5MzMxN2Y1MGVjNDEwNDRkLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=37b71af419bc1a4d",
+   "min": 1990,
+   "max": 1990
+  },
+  {
+   "h": "jimmy-choo-同名女性淡香水-100ml",
+   "id": 60641994,
+   "t": "JIMMY CHOO 同名 女性淡香水 100ml / TESTER無蓋",
+   "s": "",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxOTk0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNzAtNGxoOGhqXzE0MmM4NTIzNWJmZGQ1NGQyYWEyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=fc687c92222ad207",
+   "min": 1310,
+   "max": 1620
+  },
+  {
+   "h": "versace-凡賽斯-絕對香戀水晶女性淡香精-90ml-tester有蓋",
+   "id": 60641881,
+   "t": "VERSACE 凡賽斯 絕對香戀水晶女性淡香精 5ml / 90ml / TESTER",
+   "s": "花果調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODgxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktMWFhOHI4Z182ZjAzZGJiODZiMTJlYjY5MmU3ZC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=c11569f65d083e15",
+   "min": 2229,
+   "max": 2229
+  },
+  {
+   "h": "versace-凡賽斯-香戀水晶女性淡香水-5ml-50ml-90ml-tester",
+   "id": 60641822,
+   "t": "VERSACE 凡賽斯 香戀水晶女性淡香水 5ml / 30ml / 50ml / 90ml / TESTER",
+   "s": "花果清新調",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODIyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTYtNTc0MHBuXzI1NDY2MjNjNmZmZDE2MTBkZTYyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=6deab6b6fcc2b270",
+   "min": 270,
+   "max": 2030
+  },
   {
    "h": "arden-雅頓-綠茶薰衣草香水-100ml",
    "id": 60659312,
@@ -127,312 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODM2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgta3dtM2R4XzlhNzZlNGU5OTJhODE0NmQ4NjMyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=11d93fa932e63e2f",
    "min": 275,
    "max": 1050
-  },
-  {
-   "h": "furterer-萊法耶-複方五號精油-50m",
-   "id": 60641053,
-   "t": "FURTERER 萊法耶 複方五號精油 5號精油 3ml / 50ml",
-   "s": "洗髮前用 養護精油",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMDUzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtMTQ5MDctMXFheTd3cV80MGM1MmI4ZGFiZTdlMWE2NDFmMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=4c4c8084013c87fb",
-   "min": 60,
-   "max": 1299
-  },
-  {
-   "h": "juliart-覺亞-3in1-洗髮沐浴露-1l-附壓頭",
-   "id": 67095571,
-   "t": "JuliArt 覺亞 3in1 洗髮沐浴露 1L 附壓頭",
-   "s": "洗頭、洗臉、洗身體全方位",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzY3MDk1NTcxLzE3NzcxMDQwMDNfZWIyMWFkNmNmODlmOWI2YmZiZWUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=743ff550fc56b62e",
-   "min": 750,
-   "max": 970
-  },
-  {
-   "h": "goldwell-歌薇-藍色珊瑚礁-150ml",
-   "id": 60641741,
-   "t": "GOLDWELL 歌薇 藍色珊瑚礁PRO 150ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNzQxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNzUtMXcxdDh4eV80OTQ2MTJhMWU1MWI1M2JkYjZmNi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=67f88c80d0e9d513",
-   "min": 469,
-   "max": 469
-  },
-  {
-   "h": "octard-歐達兒-兩用水粉餅-粉芯-不含粉盒-10g-兩色可選",
-   "id": 60646839,
-   "t": "OCTARD 歐達兒 乾濕兩用水粉餅 10g 整盒 #731 / #743",
-   "s": "乾濕兩用粉餅",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ2ODM5LzE3OTg0NDg0MThfZTZiNGI4YmQyOWIwOTdmMTMwMjQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7b7ded18a15175e7",
-   "min": 269,
-   "max": 269
-  },
-  {
-   "h": "mikimoto-御木本-精華護唇膏-21g",
-   "id": 60642637,
-   "t": "MIKIMOTO 御木本 精華護唇膏 2.1g",
-   "s": "豐潤光澤護唇膏",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjM3LzE3OTgyODM2ODVfYTIxNjI0YjI3NjIyNjVjMWZjNDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=2d713af3d149f940",
-   "min": 599,
-   "max": 665
-  },
-  {
-   "h": "mikimoto-mc-御木本-珍珠光蜜粉盒-含粉撲-空盒不含蜜粉",
-   "id": 60642612,
-   "t": "MIKIMOTO 御木本 月珍珠蜜粉盒 附專用粉撲 (空盒/不含蜜粉)",
-   "s": "蜜粉空盒",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjEyLzE3OTgyODI0MTFfYjRlNzk3MGI4N2RjZGU4ZjAzYjYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4a906a58e66f2c0c",
-   "min": 459,
-   "max": 459
-  },
-  {
-   "h": "issey-miyake-三宅一生-一生之鹽-香精-parfum-50ml-100ml",
-   "id": 73019116,
-   "t": "ISSEY MIYAKE 三宅一生 一生之鹽 香精 PARFUM 50ml / 100ml",
-   "s": "海洋木質調、東方調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzczMDE5MTE2LzE3OTIyMjAyMDRfNDg0YjQ5YmI3OTYzZjM1YWZlZjYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4bd89420b4eff991",
-   "min": 1990,
-   "max": 2440
-  },
-  {
-   "h": "sabon-身體磨砂膏-600g-沒有附挖棒",
-   "id": 60659258,
-   "t": "SABON 身體磨砂膏 600g  (沒有附挖棒)",
-   "s": "身體磨砂膏",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU5MjU4LzE3NjcyNjMwMTFfZjU0NTJkZTdlMTJiZTMyMzA0ZjYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=86d4ff8b95ee9e5a",
-   "min": 1199,
-   "max": 1199
-  },
-  {
-   "h": "vaseline-凡士林-護唇膏-48g-旋轉式-原味",
-   "id": 60643044,
-   "t": "Vaseline 凡士林 護唇膏 4.8g 旋轉式 原味",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMDQ0LzE3OTgxOTY0MzRfOGRhYmZhYzJkZTk3NTM5NjRlYWQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=92802d973e257ca0",
-   "min": 73,
-   "max": 73
-  },
-  {
-   "h": "schwarzkopf-施華蔻-黑珍珠超強定型噴霧-500ml",
-   "id": 60641105,
-   "t": "Schwarzkopf 施華蔻 黑珍珠超強定型噴霧 500ml / 750ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxMTA1LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTEtZXVqb2MwXzY4NDg1NmI2NmJkYjc3N2I3MGI3LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=92e9ab50c11b990c",
-   "min": 353,
-   "max": 353
-  },
-  {
-   "h": "deodorant-spray",
-   "id": 60694059,
-   "t": "白元 清水香 室內 衣物消臭噴霧 香氛噴霧 400ml 草本 花香 白茶 白檀",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk0MDU5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNDUtMXJ4ZnBsbF8yYTVhNGI4NGY2ZjczM2RkZjc0Yi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=afaee2fbd2d01027",
-   "min": 205,
-   "max": 205
-  },
-  {
-   "h": "kao-花王-弱酸性抑菌高效去油漬洗碗精-240ml-三款可選",
-   "id": 60647885,
-   "t": "KAO 花王 弱酸性 超濃縮洗碗精 洗碗凝露 220ml 日本製",
-   "s": "濃縮去油洗碗精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ3ODg1LzE3OTgxNzc0MTNfODE1NjcyOWE2NzcxZGQ5MjUyOGUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7b9435df62fe41ce",
-   "min": 69,
-   "max": 69
-  },
-  {
-   "h": "arsoa-安露莎-淨白活膚蜜皂-環保精裝-70g-135g-無外盒-日本製",
-   "id": 60643305,
-   "t": "ARSOA 安露莎 淨白活膚蜜皂 環保精裝 無外盒 70g / 135g  日本製",
-   "s": "洗臉肥皂",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQzMzA1LzE3OTg0NDA0NThfMGZmNTIxMjYyMzgyZDAzYzdiMmYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=692d105046770f93",
-   "min": 70,
-   "max": 699
-  },
-  {
-   "h": "loccitane-歐舒丹-玫瑰花園護手霜-75ml",
-   "id": 60642644,
-   "t": "LOCCITANE 歐舒丹 玫瑰護手霜 30ml / 75ml / 150ml",
-   "s": "保濕香氛護手霜",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjQ0LzE3OTI0NzcyNDJfZTEyZDNmZTI3NDhiYjE5YWVhNDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=cbee5718a07d6bf5",
-   "min": 259,
-   "max": 259
-  },
-  {
-   "h": "kumano-熊野-pharmaac-無添加洗髮精-600ml-日本製",
-   "id": 60641560,
-   "t": "KUMANO 熊野 PHARMAAC 無添加洗髮精 600ml 日本製",
-   "s": "無添加洗髮精",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNTYwLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTktMWo0NWppaV8zMWRlMTczZWQ4YzhiODBlMDJhMC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=601a498b20d3782f",
-   "min": 150,
-   "max": 150
-  },
-  {
-   "h": "do-me-多蜜-草本保濕亮麗營養護髮霜-1000ml",
-   "id": 60641498,
-   "t": "DO ME 多蜜 35號 草本保濕亮麗營養護髮霜 1000ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxNDk4LzE3NjExMTY2MzZfOTc2YWQ5ZmY2NDlhMmM4ODQ2MDQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=a5571997bfd712dc",
-   "min": 429,
-   "max": 429
-  },
-  {
-   "h": "issey-miyake-三宅一生-一生之水-薰衣草-男性淡香水-100ml-tester",
-   "id": 60700723,
-   "t": "ISSEY MIYAKE 三宅一生 一生之水 薰衣草 男性淡香水 100ml TESTER",
-   "s": "草香清新調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNzAwNzIzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjMtejRhZWRiX2RkODY1ZDc0ZTZlZWU2NDI4YzNhLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=7c27137840effd04",
-   "min": 1430,
-   "max": 1430
-  },
-  {
-   "h": "faweio-髮葳鵝-專業型九排梳-梳子-c-2000-可耐熱-快速塑型-美髮專用",
-   "id": 60656101,
-   "t": "FAWEIO 髮葳鵝 專業型九排梳 梳子 C-2000 可耐熱 快速塑型 美髮專用",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU2MTAxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTYtY2tqY2R2X2E1YzQwZDEwOGE2ZmFjY2RhYWU3LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=d8510c65ee8b888a",
-   "min": 160,
-   "max": 160
-  },
-  {
-   "h": "染髮專用-專業-雙頭染髮梳-單支-金色-銀色",
-   "id": 60645999,
-   "t": "染髮專用 單層 三層 專業雙頭染梳 雙頭染髮梳 單支 多款可選",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQ1OTk5LzE3NzM1NTcxNThfOTJmZjdhZjI5NmMwOTRmYTk1YTYucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=08e5267c51a5abe0",
-   "min": 26,
-   "max": 45
-  },
-  {
-   "h": "loccitane-歐舒丹-乳油木修護手膜霜-150ml",
-   "id": 60642647,
-   "t": "LOCCITANE 歐舒丹 乳油木修護手膜霜 150ml",
-   "s": "密集修護手膜霜",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjQ3LzE3OTI0NzY5OTZfZjIzNDFmMmE5MTA3ZjllNjM4YWYuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=2d0d7eb8301c3a72",
-   "min": 850,
-   "max": 850
-  },
-  {
-   "h": "clinique-倩碧-水磁場-100h活水循環保濕凝膠-50ml-125ml",
-   "id": 60642610,
-   "t": "CLINIQUE 倩碧 水磁場 100H活水循環保濕凝膠 50ml / 125ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNjEwLzE3OTMzNDkzNzhfMDQ1NTYzMWI1ZGMwMDY2MmIzZDkuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=707b28a7de465f6e",
-   "min": 699,
-   "max": 1370
-  },
-  {
-   "h": "arden-雅頓-超進化黃金導航臉部膠囊-90顆-航空版",
-   "id": 60699217,
-   "t": "ARDEN 雅頓 超進化黃金導航膠囊 臉部 90顆 航空版",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk5MjE3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTYtMTNwajA5Z18wODYyNzNkM2M0NTE3Y2U4MDg1NS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=8f249bc366e74d98",
-   "min": 1630,
-   "max": 1630
-  },
-  {
-   "h": "hermes-愛馬仕-橘綠之泉-古龍水-15ml-噴式",
-   "id": 60697522,
-   "t": "HERMES 愛馬仕 橘綠之泉 古龍水 7.5ml / 15ml / 100ml",
-   "s": "柑橘清新調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk3NTIyLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNjMtMWExbmpyd183NzI1MWJiYjE2MTYxODUwNTE4NS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=fab40f9258e02ce4",
-   "min": 2450,
-   "max": 2450
-  },
-  {
-   "h": "sabon-死海鹽頭皮磨砂膏-300g",
-   "id": 60696221,
-   "t": "SABON 死海鹽頭皮磨砂膏 300g",
-   "s": "頭皮磨砂膏",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk2MjIxLzE3NjcyNjI4NzRfM2Q4OGM0OTMyM2QxNjEwMTY4NTcuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=70268aa6f13c446f",
-   "min": 1150,
-   "max": 1150
-  },
-  {
-   "h": "elizabeth-arden-伊麗莎白雅頓-綠茶蜜滴舒體霜-500ml",
-   "id": 60642599,
-   "t": "ARDEN 雅頓 綠茶蜜滴舒體霜 400ml / 500ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNTk5LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtOWNiajYwX2I2NzVhODcxOTUzMjNiMTFmZTRmLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=462a4be924d6136b",
-   "min": 569,
-   "max": 569
-  },
-  {
-   "h": "napla-娜普菈-乳油木護髮乳-柔順型-保濕型-240ml-650ml",
-   "id": 70602370,
-   "t": "NAPLA 娜普菈 乳油木護髮乳 柔順型 保濕型 240ml / 650ml",
-   "s": "乳油木護髮乳",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcwNjAyMzcwLzE3ODU2NTg2MTdfNmJjMzQ4MmRiNDUyYWIzNzExMWQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f46b35662eba37a6",
-   "min": 599,
-   "max": 1280
-  },
-  {
-   "h": "napla-娜普菈-水潤泡沫慕斯-彈力泡沫慕斯-200g",
-   "id": 60699984,
-   "t": "NAPLA 娜普菈 水潤泡沫慕斯 200g 2號",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjk5OTg0LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTYtNTEtYTczOWN4X2NiODhiOThlNTFlODQ5NzY4ZTc5LmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=c3e273e553c4b45e",
-   "min": 445,
-   "max": 445
-  },
-  {
-   "h": "napla-娜普菈-硬派髮蠟-40g-100g",
-   "id": 60678653,
-   "t": "Napla 娜普菈 硬派髮蠟 40g / 100g 公司貨",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjc4NjUzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjMtZHJoeW43X2I5ZjM3MjQxMjg3ODkwYTRhOGQwLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=de168966e8ece04b",
-   "min": 255,
-   "max": 489
-  },
-  {
-   "h": "versace-凡賽斯-狄倫粉萌-女性淡香精-5ml-30ml-50ml",
-   "id": 72741386,
-   "t": "VERSACE 凡賽斯 狄倫粉萌 女性淡香精 5ml / 30ml / 50ml",
-   "s": "花果甜美調",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzcyNzQxMzg2LzE3OTEzNTY3MzFfNjBlN2NkZWIyYWIwNjIxNzk3ZDAuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=14f0aaa57d9e02de",
-   "min": 219,
-   "max": 1960
-  },
-  {
-   "h": "dg-王者之心-男性淡香水-5ml-50ml-100ml-tester",
-   "id": 60642120,
-   "t": "D&G 王者之心 男性淡香水 5ml / 50ml / 100ml / TESTER",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyMTIwLzE3OTc3NTc3MjRfMWFjNDFhZjI0OTQ0ZWY4Y2NjODMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=6404a6e9af061cdc",
-   "min": 369,
-   "max": 1450
-  },
-  {
-   "h": "kms-極致復活素-125ml",
-   "id": 60640651,
-   "t": "KMS 極致復活素 125ml",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwNjUxLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtODgtMWRxenpoOV8zMGIwZWJiMTRjNWFmMTBiYmNjNS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=244c125273904e8b",
-   "min": 639,
-   "max": 639
-  },
-  {
-   "h": "kose-高絲-natu-savon-植物性滋潤沐浴乳-500ml-蜂蜜柚子香",
-   "id": 60655546,
-   "t": "KOSE 高絲 植物性滋潤沐浴乳 500ml 蜂蜜柚子香",
-   "s": "滋潤沐浴露",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjU1NTQ2LzE3ODkzNzc5MjRfNTQzOGI2ZmZiN2ZhOTkxZjRmMzEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=041480515ded5e39",
-   "min": 250,
-   "max": 250
-  },
-  {
-   "h": "goldwell-歌薇-光纖重建劑-18ml",
-   "id": 60640913,
-   "t": "GOLDWELL 歌薇 光纖重建劑 去黃 矯色 18ml 單罐",
-   "s": "矯色 免沖洗護髮",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwOTEzLzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTMtMXA5cjByZ19lNTZmOGMxZTdlZmMxMTBlMmI5Yi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=204a1acbd75c09ff",
-   "min": 129,
-   "max": 129
-  },
-  {
-   "h": "loreal-萊雅-新絕色漾彩護色洗髮乳-1500ml-附壓頭",
-   "id": 60640572,
-   "t": "LOREAL 萊雅 飽和護色洗髮乳 300ml / 500ml / 1500ml",
-   "s": "護色洗髮乳",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQwNTcyLzE3NzIxOTA0MTRfZDQ3ZmNjMzMxMGNjNTFiYzI4NzUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=5e55412317894902",
-   "min": 699,
-   "max": 1119
   }
  ]
 }
