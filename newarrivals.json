@@ -1,7 +1,16 @@
 {
  "v": 1,
- "updated": "2027-01-01T01:23:49.599Z",
+ "updated": "2027-01-02T01:24:25.131Z",
  "items": [
+  {
+   "h": "京喚羽-tokio-ie-金喚羽凝脂-護髮素-400g-700g",
+   "id": 60663977,
+   "t": "京喚羽 TOKIO IE 金喚羽凝脂 護髮素 400g / 700g",
+   "s": "嚴重受損髮 護髮素",
+   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjYzOTc3LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjEtNGsyanl4XzdmODBhMjY2ODY5NmZmOGE2NTVkLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=9b4434e175031677",
+   "min": 2120,
+   "max": 2520
+  },
   {
    "h": "yanagiya-柳屋-髮根營養液-柑橘加強版-240ml-日本平輸",
    "id": 60666797,
@@ -424,15 +433,6 @@
    "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQyNTk4LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNjMtMWY4YWdjMV9iYmVlYWQzOGNhMGYxN2VlMzc5Ni5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=442e1228a8b03d82",
    "min": 299,
    "max": 339
-  },
-  {
-   "h": "calvin-klein-凱文克萊-ck-one-中性淡香水-15ml-100ml-200ml-tester",
-   "id": 60641836,
-   "t": "凱文克萊 CK ONE 中性淡香水",
-   "s": "",
-   "img": "//cdn-general.cybassets.com/media/W1siZiIsIjMzNTg1L3Byb2R1Y3RzLzYwNjQxODM2LzMzNTg1LXByb2R1Y3QtcGhvdG8tMjAyNTEwMTUtNTgta3dtM2R4XzlhNzZlNGU5OTJhODE0NmQ4NjMyLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=11d93fa932e63e2f",
-   "min": 275,
-   "max": 1050
   }
  ]
 }
